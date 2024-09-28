@@ -1,0 +1,82 @@
+import React from "react";
+import team from "../../public/assets/team.svg";
+import team2 from "../../public/assets/team2.svg";
+import icon1 from "../../public/assets/icon1.png";
+import icon4 from "../../public/assets/icon4.png";
+import icon5 from "../../public/assets/icon5.png";
+
+const Team = () => {
+  return (
+    <div
+      className="w-full text-center pb-32 overflow-x-hidden bg-[#F9F9F9] "
+      name="team"
+      id="team"
+    >
+      <div className="flex flex-col items-center justify-center lg:mt-32 mx-auto  w-full lg:w-[1400px]  text-left md:px-5  md:mt-20 md:flex-row">
+        <div className="relative  group w-1/3 lg:ml-28">
+          <img
+            src={team}
+            alt="recreatation image "
+            className="w-full h-full transition-opacity duration-700 ease-in-out  group-hover:opacity-0"
+          />
+          <img
+            src={team2}
+            alt="recreation image 2"
+            className="absolute top-0 opacity-0 w-full h-full rounded-3xl transition-opacity duration-700 ease-in-out group-hover:opacity-100 "
+          />
+        </div>
+
+        <div className="flex flex-col items-center justify-center w-1/2    mx-auto text-left md:px-5 md:gap-5 md:mt-20 md:flex-row">
+          <div className=" relative bottom-11">
+            <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-6 md:mb-5">
+              Competitive Team
+            </h2>
+            <p className="lg:leading-6 md:text-[16px]">
+              If you're passionate about dance and eager to take <br />
+              your skills to the next level, our competitive team could <br />
+              be the perfect fit. Compete in regional and national <br /> events
+            </p>
+            <h2 className="lg:text-5xl font-bold lg:mb-10 lg:mt-16 md:mt-10 md:mb-5 md:text-3xl">
+              Why Choose Us?
+            </h2>
+            <div className="">
+              <p className="flex gap-3 items-center lg:leading-10  md:leading-5 mb-5 text-lg">
+                <img src={icon1} alt="" />
+                <span className="leading-6">
+                  <span className="font-semibold"> Advanced Training: </span>
+                  Improve technique, precision, <br /> and performance skills.
+                </span>
+              </p>
+              <p className="flex gap-3 items-center mb-5 text-lg">
+                <img src={icon4} alt="" />
+                <span className="leading-6">
+                  <span className="font-semibold"> Achieve Greatness: </span>
+                  Experience the thrill of <br /> competing and winning in front
+                  of live audiences.
+                </span>
+              </p>
+              <p className="flex gap-3 items-center mb-5 text-lg">
+                <img src={icon5} alt="" />
+                <span className="leading-6">
+                  <span className="font-semibold"> Build Confidence: </span>
+                  Gain stage experience and <br /> develop leadership and
+                  teamwork skills.
+                </span>
+              </p>
+            </div>
+            <p className="mt-8 text-lg">
+              Stay fit, make new friends, and express yourself through <br />{" "}
+              dance.
+            </p>
+
+            <button className="rounded-full  bg-[#FFD233] border block  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8">
+              Learn More
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Team;
