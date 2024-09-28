@@ -1,5 +1,4 @@
 import React from "react";
-import Navbar from "../Components/Navbar";
 import Hero from "../Components/Hero";
 import About from "../Components/About";
 import DancePrograms from "../Components/DancePrograms";
@@ -12,7 +11,6 @@ import InstagramSection from "../Components/InstagramSection";
 const Home = () => {
   return (
     <>
-      <Navbar />
       <Hero />
       <About />
       <DancePrograms />

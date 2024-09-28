@@ -18,11 +18,13 @@ const InstagramSection = () => {
         <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% p-20  w-9/12 mt-20 rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain">
           <div className="relative">
             <img src={iphone} alt="" className="z-50" />
-            <img
-              src={insta1}
-              alt=""
-              className="absolute top-0 -z-0 h-[30rem]"
-            />
+            <div className=" w-full absolute top-0">
+              <img
+                src={insta1}
+                alt=""
+                className="absolute top-0 left-[0.72rem] rounded-tl-3xl rounded-tr-3xl -z-0 h-[30rem]"
+              />
+            </div>
           </div>
           <div className="relative">
             <img src={iphone} alt="" className="z-50" />
