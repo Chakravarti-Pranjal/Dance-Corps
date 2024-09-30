@@ -1,12 +1,11 @@
 import React from "react";
 import { FaCheck } from "react-icons/fa";
-import gridImage from "../../public/assets/grid1.svg";
+import gridImage from "../../public/assets/imgs/grid1.svg";
 
 const About = () => {
   return (
     <div
       className="w-full bg-[#F3F1F1] text-center lg:py-32 md:py-28 overflow-x-hidden"
-      name="studio"
       id="studio"
     >
       <div>
@@ -18,7 +17,7 @@ const About = () => {
           </i>
         </p>
 
-        <div className="flex flex-col items-center justify-center lg:mt-32 lg:gap-20 w-full lg:w-[1400px] mx-auto text-left md:px-5 md:gap-5 md:mt-20 md:flex-row">
+        <div className="flex flex-col items-center justify-center lg:mt-32 2xl:gap-20 lg:gap-8 w-full 2xl:w-[1400px] lg:w-[1150px] mx-auto text-left md:px-5 md:gap-5 md:mt-20 md:flex-row">
           <div className="w-1/2">
             <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-10 md:mb-5">
               Studio Overview:

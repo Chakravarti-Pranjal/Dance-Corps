@@ -3,9 +3,9 @@ import "react-responsive-carousel/lib/styles/carousel.min.css";
 import { Carousel } from "react-responsive-carousel";
 
 import TestimonialCard from "./TestimonialCard";
-import testimonial1 from "../../public/assets/testimonial1.png";
-import testimonial2 from "../../public/assets/testimonial2.png";
-import testimonial3 from "../../public/assets/testimonial3.png";
+import testimonial1 from "../../public/assets/imgs/testimonial1.png";
+import testimonial2 from "../../public/assets/imgs/testimonial2.png";
+import testimonial3 from "../../public/assets/imgs/testimonial3.png";
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 
 const Testimonial = () => {

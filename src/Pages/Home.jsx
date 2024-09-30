@@ -7,6 +7,9 @@ import Team from "../Components/Team";
 import Instructors from "../Components/Instructors";
 import Testimonial from "../Components/Testimonial";
 import InstagramSection from "../Components/InstagramSection";
+import DanceGallery from "../Components/DanceGallery";
+import ContactForm from "../Components/ContactForm";
+import ContactUs from "../Components/ContactUs";
 
 const Home = () => {
   return (
@@ -19,6 +22,9 @@ const Home = () => {
       <Instructors />
       <Testimonial />
       <InstagramSection />
+      <DanceGallery />
+      <ContactForm />
+      <ContactUs />
     </>
   );
 };

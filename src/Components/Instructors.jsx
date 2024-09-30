@@ -1,10 +1,10 @@
 import React from "react";
 import { GoArrowUpRight } from "react-icons/go";
 
-import instructor1 from "../../public/assets/instructor1.svg";
-import instructor2 from "../../public/assets/instructor2.svg";
-import instructor3 from "../../public/assets/instructor3.svg";
-import instructor4 from "../../public/assets/instructor4.svg";
+import instructor1 from "../../public/assets/imgs/instructor1.svg";
+import instructor2 from "../../public/assets/imgs/instructor2.svg";
+import instructor3 from "../../public/assets/imgs/instructor3.svg";
+import instructor4 from "../../public/assets/imgs/instructor4.svg";
 
 const tutors = [
   {

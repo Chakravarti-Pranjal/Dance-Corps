@@ -1,5 +1,5 @@
 import React from "react";
-import heroVideo from "../../public/assets/hero-video.mp4";
+import heroVideo from "../../public/assets/videos/hero-video.mp4";
 
 const Hero = () => {
   return (

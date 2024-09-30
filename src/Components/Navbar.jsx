@@ -1,12 +1,12 @@
 import React from "react";
-import logo from "../../public/assets/logo.svg";
+import logo from "../../public/assets/imgs/logo.svg";
 import { Link } from "react-scroll";
 
 const Navbar = () => {
   return (
     <div className="w-full bg-black text-[#8D8B8B] z-50 sticky">
       <div className="py-1 flex items-center xl:w-[1400px] justify-between mx-auto md:px-3">
-        <div className="2xl:px-0 lg:pl-20 lg:w-32 md:w-16">
+        <div className="2xl:px-0 lg:pl-20 2xl:w-32 lg:w-44 md:w-16">
           <img src={logo} alt="logo" />
         </div>
 
@@ -56,10 +56,10 @@ const Navbar = () => {
             <span className="border-b-2 border-[#FFD233] px-12 relative top-2 right-3 hidden"></span>
           </Link>
           <Link
-            to=""
+            to="gallery"
             spy={true}
             smooth={true}
-            offset={50}
+            offset={0}
             duration={500}
             className="flex flex-col"
           >
@@ -78,11 +78,11 @@ const Navbar = () => {
             <span className="border-b-2 border-[#FFD233] px-12 relative top-2 right-3 hidden"></span>
           </Link>
           <Link
-            to=""
+            to="Contact"
             spy={true}
             smooth={true}
-            offset={50}
-            duration={500}
+            offset={80}
+            duration={3000}
             className="flex flex-col"
           >
             Contact Us

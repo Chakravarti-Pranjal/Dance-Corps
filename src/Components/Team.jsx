@@ -1,9 +1,9 @@
 import React from "react";
-import team from "../../public/assets/team.svg";
-import team2 from "../../public/assets/team2.svg";
-import icon1 from "../../public/assets/icon1.png";
-import icon4 from "../../public/assets/icon4.png";
-import icon5 from "../../public/assets/icon5.png";
+import team from "../../public/assets/imgs/team.svg";
+import team2 from "../../public/assets/imgs/team2.svg";
+import icon1 from "../../public/assets/imgs/icon1.png";
+import icon4 from "../../public/assets/imgs/icon4.png";
+import icon5 from "../../public/assets/imgs/icon5.png";
 
 const Team = () => {
   return (
@@ -69,7 +69,7 @@ const Team = () => {
               dance.
             </p>
 
-            <button className="rounded-full  bg-[#FFD233] border block  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8">
+            <button className="rounded-full  bg-[#FFD233] hover:bg-yellow-500 border block  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8">
               Learn More
             </button>
           </div>

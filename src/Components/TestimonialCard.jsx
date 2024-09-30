@@ -1,5 +1,5 @@
 import React from "react";
-import stars from "../../public/assets/stars.png";
+import stars from "../../public/assets/imgs/stars.png";
 
 const TestimonialCard = ({ img, name, about }) => {
   return (

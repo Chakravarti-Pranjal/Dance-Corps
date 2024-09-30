@@ -1,9 +1,9 @@
 import React from "react";
-import recreate from "../../public/assets/recreate.svg";
-import recreate2 from "../../public/assets/recreate2.svg";
-import icon1 from "../../public/assets/icon1.png";
-import icon2 from "../../public/assets/icon2.png";
-import icon3 from "../../public/assets/icon3.png";
+import recreate from "../../public/assets/imgs/recreate.svg";
+import recreate2 from "../../public/assets/imgs/recreate2.svg";
+import icon1 from "../../public/assets/imgs/icon1.png";
+import icon2 from "../../public/assets/imgs/icon2.png";
+import icon3 from "../../public/assets/imgs/icon3.png";
 
 const RecreationalDance = () => {
   return (
@@ -12,7 +12,7 @@ const RecreationalDance = () => {
       name="recreational"
       id="recreational"
     >
-      <div className="flex flex-col items-center justify-center lg:mt-32 w-full lg:w-[1400px] mx-auto text-left md:px-5 md:mt-20 md:flex-row">
+      <div className="flex flex-col items-center justify-center lg:mt-32 w-full  lg:w-[1400px] mx-auto text-left md:px-5 md:mt-20 md:flex-row">
         <div className="w-1/2 ">
           <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-6 md:mb-5">
             Recreational Dance Programs
@@ -54,7 +54,7 @@ const RecreationalDance = () => {
             dance.
           </p>
 
-          <button className="rounded-full  bg-[#FFD233] border block  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8">
+          <button className="rounded-full  bg-[#FFD233] border block hover:bg-yellow-500  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8">
             Learn More
           </button>
         </div>

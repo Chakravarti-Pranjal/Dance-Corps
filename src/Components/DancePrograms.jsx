@@ -7,10 +7,10 @@ import "swiper/css/pagination";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 
 import SlideCard from "../SlideCard";
-import pg1 from "../../public/assets/pg1.png";
-import pg2 from "../../public/assets/pg2.png";
-import pg3 from "../../public/assets/pg3.png";
-import pg4 from "../../public/assets/pg4.png";
+import pg1 from "../../public/assets/imgs/pg1.png";
+import pg2 from "../../public/assets/imgs/pg2.png";
+import pg3 from "../../public/assets/imgs/pg3.png";
+import pg4 from "../../public/assets/imgs/pg4.png";
 
 const DancePrograms = () => {
   return (
@@ -88,10 +88,6 @@ const DancePrograms = () => {
           />
         </SwiperSlide>
       </Swiper>
-
-      <button className="rounded-full italic  border-[#FFD233] border block mx-auto px-4 py-2 text-yellow-400 hover:bg-yellow-400 hover:text-black  lg:mt-12 lg:text-xl md:mt-8">
-        See More
-      </button>
     </div>
   );
 };
