@@ -6,10 +6,10 @@ const ContactForm = () => {
     <div className="w-full bg-[#F9F9F9] py-32" id="Contact">
       <div className="text-center mx-auto">
         <h2 className="text-4xl font-semibold mb-3">Get in touch</h2>
-        <p className="text-[#667085]">
+        <p className="text-[#667085] mx-4">
           Have questions or want to join a class? Fill out the form below,{" "}
-          <br /> and we’ll get back to you shortly.
-          <div className="py-5 px-10  bg-white  w-[30rem] mx-auto mt-10 rounded-3xl flex flex-col items-center justify-center">
+          <br className="md:block hidden " /> and we’ll get back to you shortly.
+          <div className="py-5 px-10  bg-white  md:w-[30rem] md:mx-auto mx-4  mt-10 rounded-3xl flex flex-col items-center justify-center">
             <img src={contactIcon} alt="" className="text-center" />
             <p className="text-lg">Contact Form</p>
 

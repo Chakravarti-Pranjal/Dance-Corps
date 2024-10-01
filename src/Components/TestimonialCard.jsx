@@ -3,7 +3,7 @@ import stars from "../../public/assets/imgs/stars.png";
 
 const TestimonialCard = ({ img, name, about }) => {
   return (
-    <div className="flex flex-col text-center items-center mt-20  lg:w-1/2 mx-auto">
+    <div className="flex flex-col text-center items-center mt-20  lg:w-1/2 mx-auto  w-full">
       <div className="w-40">
         <img src={img} alt="" />
       </div>
@@ -11,7 +11,7 @@ const TestimonialCard = ({ img, name, about }) => {
       <div className="mt-1">
         <img src={stars} alt="" />
       </div>
-      <p className="mt-10 italic ">{about}</p>
+      <p className="md:mt-10 mt-6 italic md:text-base text-[13px]">{about}</p>
     </div>
   );
 };

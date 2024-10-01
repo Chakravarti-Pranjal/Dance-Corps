@@ -15,12 +15,16 @@ import pg4 from "../../public/assets/imgs/pg4.png";
 const DancePrograms = () => {
   return (
     <div className=" py-28">
-      <div className="mx-auto flex flex-col items-center justify-center leading-10 mb-12">
+      <div className="mx-auto flex flex-col items-center justify-center md:leading-10 mb-12">
         <p className="rounded-full  bg-[#FFD233]   px-5 py-1  text-black ">
           Most Trending
         </p>
-        <h1 className="lg:text-6xl font-bold my-5">Our Dance Programs</h1>
-        <i className="text-xl">Find the Perfect Dance Class for You!</i>
+        <h1 className="lg:text-6xl font-bold my-5 md:text-5xl text-3xl">
+          Our Dance Programs
+        </h1>
+        <i className="md:text-xl text-sm">
+          Find the Perfect Dance Class for You!
+        </i>
       </div>
 
       <Swiper

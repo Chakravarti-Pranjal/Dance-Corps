@@ -35,36 +35,39 @@ const tutors = [
 
 const Instructors = () => {
   return (
-    <div className="w-full py-28 pb- text-center pb-52">
-      <h1 className="text-6xl font-bold">
-        Meet Our Talented <p className="mt-2">Instructors</p>
+    <div className="w-full md:py-28 pb- text-center md:pb-52 py-20">
+      <h1 className="md:text-6xl font-bold text-[2.2rem]">
+        Meet Our Talented <p className="md:mt-2 -mt-2">Instructors</p>
       </h1>
-
-      <div className="flex justify-around mt-24 lg:w-[1400px] mx-auto">
+      <div className="flex gap-8 justify-around  overflow-x-scroll w-full h-full lg:w-[1400px] mx-auto py-10 px-10">
         {tutors.map((item, index) => (
-          <>
-            <div
-              key={index}
-              className="w-[20rem] sm:w-[23.5rem] lg:w-[18rem] xl:w-[28.5rem] mx-auto relative group transform transition-all duration-700 ease-in-out hover:scale-105"
-            >
+          <div
+            key={index}
+            className="flex-shrink-0  w-[20rem] sm:w-[23.5rem] lg:w-[18rem] xl:w-[28.5rem] mx-auto relative group transform transition-all duration-700 ease-in-out hover:scale-105"
+          >
+            {/* Image container */}
+            <div className="w-full h-full">
+              {" "}
+              {/* Adjust the height here if needed */}
               <img
                 src={item.img}
                 alt={item.name}
-                className=" object-cover rounded-br-[2.4rem] rounded-bl-[2.4rem]"
+                className="object-cover w-full h-full rounded-br-[2.4rem] rounded-bl-[2.4rem]" // Ensure image fills the container
               />
+            </div>
 
-              <div className="p-20 absolute bottom-0 w-[91.5%] h-1/2 bg-custom-gradient2 rounded-br-[2.4rem] rounded-bl-[2.4rem] transition-all duration-700 ease-in-out delay-100 px-20 text-center">
-                <div className="absolute bottom-7 left-10 text-white opacity-100">
-                  <p className="text-3xl">{item.name}</p>
-                  <p className="text-[#9B9B9B] text-sm">{item.role}</p>
-                  <p className="text-[#9B9B9B] text-sm">{item.about}</p>
-                  <p className="cursor-pointer text-[#FFD233] text-base flex items-center justify-center pt-2 gap-1 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-in-out delay-100 ">
-                    Read more <GoArrowUpRight />
-                  </p>
-                </div>
+            {/* Text container */}
+            <div className="absolute bottom-0 w-full h-[200px] bg-custom-gradient2 rounded-br-[2.4rem] rounded-bl-[2.4rem] transition-all duration-700 ease-in-out delay-100 px-8 text-center">
+              <div className="absolute bottom-7 left-10 text-white opacity-100">
+                <p className="text-3xl">{item.name}</p>
+                <p className="text-[#9B9B9B] text-sm">{item.role}</p>
+                <p className="text-[#9B9B9B] text-sm">{item.about}</p>
+                <p className="cursor-pointer text-[#FFD233] text-base flex items-center justify-center pt-2 gap-1 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-in-out delay-100">
+                  Read more <GoArrowUpRight />
+                </p>
               </div>
             </div>
-          </>
+          </div>
         ))}
       </div>
     </div>

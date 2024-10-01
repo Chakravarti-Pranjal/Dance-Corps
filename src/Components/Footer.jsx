@@ -5,46 +5,64 @@ import { IoLogoInstagram } from "react-icons/io";
 
 const Footer = () => {
   return (
-    <div className="w-full bg-black text-white py-24 leading-10">
-      <div className="mx-auto w-[1200px] flex  gap-20  border-white justify-center">
-        <div>
+    <div className="w-full bg-black text-white py-12 md:py-24 leading-10">
+      <div className="lg:mx-auto px-4 md:px-0 lg:w-[1400px]   md:mx-8 grid  grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 justify-center">
+        {/* Subscribe Section */}
+        <div className=" p-6 order-4 lg:order-1 lg:w-96 ">
           <h3 className="text-xl font-semibold">Subscribe for More News</h3>
-          <div className="bg-white rounded-full flex border my-7 ">
+          <div className="bg-white text-black rounded-full flex border my-7 py-1 px-2 md:px-1 max-w-full md:max-w-md">
             <input
               type="email"
               placeholder="Email Address"
-              className="rounded-tl-full rounded-bl-full px-3"
+              className="rounded-tl-full rounded-bl-full px-3 py-1 w-full border-none outline-none"
             />
-            <button className="bg-[#FFD233] px-6 py-2 rounded-full">
+            <button className="bg-[#FFD233] px-5 py-1 rounded-full">
               Subscribe
             </button>
           </div>
-          <div className=" flex gap-8 text-4xl mt-24">
+
+          <div className="flex gap-6 md:gap-8 text-4xl ml-4 lg:ml-0 mt-12 md:mt-24">
             <FaLinkedin />
             <BsTwitterX />
             <FaFacebook />
             <IoLogoInstagram />
           </div>
         </div>
-        <div>
-          <h3 className="text-2xl font-semibold">Company</h3>
-          <p className="mt-5">Home</p>
-          <p>About Me</p>
-          <p>Services</p>
-        </div>
-        <div>
-          <h3 className="text-2xl font-semibold">Resources</h3>
-          <p className="mt-5">Blogs</p>
-          <p>Events</p>
-          <p>Books</p>
-        </div>
-        <div>
-          <h3 className="text-2xl font-semibold">Contact</h3>
-          <p className="mt-5">Greyson Lane 6212-648 Palarni.</p>
-          <p>(610) 945-7986</p>
-          <p>hello@thedancecorps.co</p>
 
-          <button className="bg-[#FFD233] px-8 py-1 rounded-full text-black mt-4">
+        {/* Company Section */}
+        <div className=" p-6 order-1 lg:order-2 lg:relative lg:left-32 lg:w-60">
+          <h3 className="text-xl md:text-2xl font-semibold">Company</h3>
+          <p className="md:mt-5">Home</p>
+          <p>About Me</p>
+          <p>Our Studio</p>
+          <p>Recreational Dance</p>
+          <p>Competitive Team</p>
+        </div>
+
+        {/* Resources Section */}
+        <div className=" p-6 order-2 lg:order-3   lg:relative lg:left-20 lg:w-40">
+          <h3 className="text-xl md:text-2xl font-semibold">Resources</h3>
+          <p className="md:mt-5">Blogs</p>
+          <p>Events</p>
+          <p>News</p>
+        </div>
+
+        {/* Contact Section */}
+        <div className=" p-6 order-3 lg:order-4">
+          <h3 className="text-xl md:text-2xl font-semibold">Contact</h3>
+          <p className="md:mt-5">
+            <span className="font-semibold">Address:</span> 123 Dance Ave, City,
+            State
+          </p>
+          <p>
+            <span className="font-semibold">Phone: </span>+1-123-456-7890
+          </p>
+          <p>
+            <span className="font-semibold">Email: </span>
+            contact@dancestudio.com
+          </p>
+
+          <button className="bg-[#FFD233] px-6 md:px-8 py-1 rounded-full text-black mt-4">
             Free Enquiry
           </button>
         </div>

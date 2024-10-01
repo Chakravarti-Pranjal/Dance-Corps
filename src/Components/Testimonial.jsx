@@ -12,10 +12,11 @@ const Testimonial = () => {
   return (
     <div className="w-full bg-black text-white text-center">
       <div className="py-24 pb-32">
-        <h1 className="text-7xl font-bold">
-          What Our Students & <span className="block mt-2"> Family Say </span>
+        <h1 className="md:text-7xl font-bold text-3xl">
+          What Our Students &{" "}
+          <span className="block md:mt-2 mt-1"> Family Say </span>
         </h1>
-        <p className="italic my-12 text-2xl">
+        <p className="italic md:my-12 md:text-2xl text-sm px-10 my-8">
           Hear from Our Happy Students and Parents
         </p>
 
@@ -34,7 +35,7 @@ const Testimonial = () => {
                 <button
                   type="button"
                   onClick={clickHandler}
-                  className="absolute left-2 top-2/3 transform -translate-y-1/2  text-white  z-10"
+                  className="absolute left-2 top-2/3 transform -translate-y-1/2  text-white  z-10 md:block hidden"
                 >
                   <IoIosArrowBack size={25} />
                 </button>
@@ -45,7 +46,7 @@ const Testimonial = () => {
                 <button
                   type="button"
                   onClick={clickHandler}
-                  className="absolute right-2 top-2/3 transform -translate-y-1/2  text-white  z-10"
+                  className="absolute right-2 top-2/3 transform -translate-y-1/2  text-white  z-10 md:block hidden"
                 >
                   <IoIosArrowForward size={25} />
                 </button>

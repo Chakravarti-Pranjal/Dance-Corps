@@ -18,14 +18,15 @@ const DanceGallery = () => {
   return (
     <div className="w-full pb-40 pt-10" id="gallery">
       <div className="text-center">
-        <h1 className="text-6xl font-bold mb">Dance Gallery</h1>
-        <p className="italic mt-5">
+        <h1 className="md:text-6xl font-bold mb text-5xl">Dance Gallery</h1>
+        <p className="italic mt-5 md:text-base md:px-0 text-sm px-12">
           {" "}
           Stay inspired with daily posts featuring dancers, studio events, and{" "}
-          <br /> sneak peeks of upcoming performances.
+          <br className="md:block hidden" /> sneak peeks of upcoming
+          performances.
         </p>
-        <div className="mx-auto  xl:w-[70vw]  mt-20 cursor-pointer relative">
-          <div className="grid lg:grid-cols-4 md:grid-cols-3 gap-5">
+        <div className="mx-auto  xl:w-[70vw]  md:mt-20 mt-10 cursor-pointer relative">
+          <div className="grid lg:grid-cols-4 md:grid-cols-3 grid-cols-2 mx-4 gap-5">
             <div onClick={() => setSelectedImage(galleryImg1)}>
               <img src={galleryImg1} alt="" />
             </div>
@@ -76,7 +77,7 @@ const DanceGallery = () => {
           )}
         </div>
       </div>
-      <button className="rounded-full italic  absolute right-64  border-[#FFD233] border  px-8 py-4 text-yellow-400 hover:bg-yellow-400 hover:text-black  lg:mt-12 lg:text-xl md:mt-8">
+      <button className="rounded-full italic  absolute right-64  border-[#FFD233] border  px-8 md:py-4 py-2  text-yellow-400 hover:bg-yellow-400 hover:text-black  lg:mt-12 lg:text-xl md:mt-8 mt-8">
         See More
       </button>
     </div>
