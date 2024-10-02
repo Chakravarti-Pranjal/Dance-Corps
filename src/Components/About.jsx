@@ -22,28 +22,28 @@ const About = () => {
             <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-10 md:mb-5 mt-8 text-xl mb-2 ">
               Studio Overview:
             </h2>
-            <p className="lg:leading-7 md:text-[15px] text-justify">
+            <p className="lg:leading-7 md:text-[15px] md:text-left text-justify">
               Founded with a passion for dance, our studio has been serving the{" "}
-              <br className="lg:block hidden" />
+              <br className=" hidden" />
               community for over 10 years. We offer a wide variety of classes
-              for all <br className="lg:block hidden" /> ages and skill levels,
+              for all <br className=" hidden" /> ages and skill levels,
               from beginners to advanced dancers. Our goal{" "}
-              <br className="lg:block hidden" /> is to inspire confidence,
+              <br className=" hidden" /> is to inspire confidence,
               creativity, and discipline through the art of{" "}
-              <br className="lg:block hidden" /> dance. With our dedicated
+              <br className=" hidden" /> dance. With our dedicated
               instructors, modern facilities, and{" "}
-              <br className="lg:block hidden" /> welcoming community, we create
-              a space where students can <br className="lg:block hidden" />{" "}
+              <br className=" hidden" /> welcoming community, we create
+              a space where students can <br className=" hidden" />{" "}
               thrive and express themselves.
             </p>
-            <hr className="lg:mt-20 lg:block md:hidden" />
+            <hr className="lg:mt-20  md:hidden" />
 
             <h2 className="lg:text-5xl font-bold lg:mb-10 lg:mt-8 md:mt-10 md:mb-5 md:text-3xl mt-10 text-xl mb-3">
               Why Choose Us?
             </h2>
             <div className="leading-10">
               <p className="flex gap-3 md:items-center lg:leading-10  md:leading-5 ">
-                <FaCheck className=" bg-green-600 text-white p-1 text-lg rounded-full lg:bottom-0 relative md:bottom-2  top-3" />
+                <FaCheck className=" bg-green-600 text-white p-1 text-lg rounded-full lg:top-0 relative md:bottom-2  top-3" />
                 Certified instructors with years of experience
               </p>
               <p className="flex gap-3 items-center ">

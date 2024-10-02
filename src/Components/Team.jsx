@@ -9,24 +9,24 @@ const Team = () => {
   return (
     <div
       className="w-full text-center pb-32 overflow-x-hidden bg-[#F9F9F9] "
-      name="team"
       id="team"
     >
-      <div className="grid md:grid-flow-row items-center justify-center lg:mt-32 mx-auto  w-full lg:w-[1400px]  text-left md:px-5  md:mt-20 md:flex-row">
-        <div className="relative  group md:w-1/3 mx-6 lg:ml-28 md:order-1 order-2">
+      <div className="grid grid-flow-row md:grid-flow-col items-center justify-center lg:mt-32 mx-auto   w-full lg:w-[1250px] 2xl:w-[1400px]  text-left md:px-5  md:mt-20 md:flex-row">
+        <div className="relative group  md:order-1 order-2 p-10 md:mx-5">
           <img
             src={team}
-            alt="recreatation image "
-            className="w-full h-full transition-opacity duration-700 ease-in-out  group-hover:opacity-0"
+            alt="recreation image"
+            className="w-full h-full transition-opacity duration-700 ease-in-out group-hover:opacity-0"
           />
           <img
             src={team2}
             alt="recreation image 2"
-            className="absolute top-0 opacity-0 w-full h-full rounded-3xl transition-opacity duration-700 ease-in-out group-hover:opacity-100 "
+            className="absolute top-0 left-0 w-full h-full rounded-3xl transition-opacity duration-700 ease-in-out opacity-0 group-hover:opacity-100"
           />
         </div>
 
-        <div className="flex flex-col items-center justify-center md:w-1/2  md:mx-auto text-left md:px-5 md:gap-5 md:mt-20 md:flex-row md:order-2 order-1 mx-8 mt-24">
+
+        <div className="flex flex-col items-center justify-center   md:mx-auto text-left md:px-5 md:gap-5 md:mt-20 md:flex-row md:order-2 order-1 mx-8 mt-24">
           <div className=" relative bottom-11">
             <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-6 md:mb-5 text-3xl mb-5 ">
               Competitive Team

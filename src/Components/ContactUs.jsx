@@ -16,7 +16,7 @@ const ContactUs = () => {
           If you'd like to reach out directly, here’s how you can contact us:
         </p>
 
-        <div className="flex flex-col md:flex-row items-center justify-center md:gap-48 gap-10 mt-20">
+        <div className="flex flex-col md:flex-row items-center justify-around lg:gap-48 gap-10 mt-20">
           <div className="text-center flex flex-col items-center ">
             <img src={phone} alt="" className="mb-3" />
             <h3 className="text-lg font-semibold">Phone</h3>

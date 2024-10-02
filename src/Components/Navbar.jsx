@@ -21,7 +21,7 @@ const Navbar = () => {
   }, [menuRef]);
 
   return (
-    <div className="w-full bg-black text-[#8D8B8B] z-50 sticky top-0 ">
+    <div className="w-full bg-black text-[#8D8B8B] stiky  ">
       <div className="py-2 px-8 flex items-center xl:w-[1400px] justify-between mx-auto md:px-3">
         {/* Logo */}
         <div className="2xl:px-0 lg:pl-20 2xl:w-32 lg:w-44 md:w-20 w-16">

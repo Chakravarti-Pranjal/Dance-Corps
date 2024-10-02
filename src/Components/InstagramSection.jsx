@@ -15,9 +15,9 @@ import Iphone from "./Iphone";
 
 const InstagramSection = () => {
   return (
-    <div className="w-full py-40 text-center">
+    <div className="w-full py-16 md:py-40 text-center">
       <div className="">
-        <h1 className="md:text-6xl font-semibold text-3xl">
+        <h1 className="md:text-6xl ms:font-semibold font-bold text-3xl">
           Follow Us on Instagram
         </h1>
         <p className="italic md:text-xl my-7 text-[#383737] text-[14px] px-10">
@@ -26,7 +26,7 @@ const InstagramSection = () => {
           performances.
         </p>
 
-        <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% p-20  2xl:w-9/12 md:mt-20 -mt-10 rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain lg:overflow-x-hidden overflow-x-scroll ">
+        <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% py-20 px-12  2xl:w-9/12 md:mt-20 -mt-10 rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain lg:overflow-x-hidden overflow-x-scroll ">
           {/* first reel */}
           <Iphone video={video1} instaImg={insta1} />
 
@@ -35,7 +35,6 @@ const InstagramSection = () => {
 
           {/* third reel */}
           <Iphone video={video3} instaImg={insta3} />
-
           {/* fourth reel */}
           <div className="relative z-40">
             {/* First image (iPhone) */}

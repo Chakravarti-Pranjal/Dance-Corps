@@ -6,7 +6,7 @@ import { IoLogoInstagram } from "react-icons/io";
 const Footer = () => {
   return (
     <div className="w-full bg-black text-white py-12 md:py-24 leading-10">
-      <div className="lg:mx-auto px-4 md:px-0 lg:w-[1400px]   md:mx-8 grid  grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 justify-center">
+      <div className="lg:mx-auto px-4 md:px-0 lg:w-[1300px] max-w-[1400px]   md:mx-8 grid  grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 justify-center">
         {/* Subscribe Section */}
         <div className=" p-6 order-4 lg:order-1 lg:w-96 ">
           <h3 className="text-xl font-semibold">Subscribe for More News</h3>
@@ -22,10 +22,10 @@ const Footer = () => {
           </div>
 
           <div className="flex gap-6 md:gap-8 text-4xl ml-4 lg:ml-0 mt-12 md:mt-24">
-            <FaLinkedin />
-            <BsTwitterX />
+            <FaLinkedin  />
+            <BsTwitterX className="text-3xl" />
             <FaFacebook />
-            <IoLogoInstagram />
+            <IoLogoInstagram className="text-5xl" />
           </div>
         </div>
 

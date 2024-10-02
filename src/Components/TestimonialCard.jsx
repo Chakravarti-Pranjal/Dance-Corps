@@ -11,7 +11,7 @@ const TestimonialCard = ({ img, name, about }) => {
       <div className="mt-1">
         <img src={stars} alt="" />
       </div>
-      <p className="md:mt-10 mt-6 italic md:text-base text-[13px]">{about}</p>
+      <p className="md:mt-10 mt-6 italic md:text-sm text-[13px]">{about}</p>
     </div>
   );
 };
