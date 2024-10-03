@@ -39,7 +39,7 @@ const Instructors = () => {
       <h1 className="md:text-6xl font-bold text-[2.2rem]">
         Meet Our Talented <p className="md:mt-2 -mt-2">Instructors</p>
       </h1>
-      <div className="flex  justify-around overflow-x-scroll custom-scrollbar  w-full h-full lg:w-[1350px] md:gap-0 mx-auto py-10 px-10 gap-10">
+      <div className="flex  justify-around  md:overflow-x-hidden overflow-x-scroll custom-scrollbar  w-full h-full lg:w-[1350px] md:gap-0 mx-auto py-10 px-10 gap-10">
         {tutors.map((item, index) => (
           <div
             key={index}

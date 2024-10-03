@@ -21,8 +21,8 @@ const Footer = () => {
             </button>
           </div>
 
-          <div className="flex gap-6 md:gap-8 text-4xl ml-4 lg:ml-0 mt-12 md:mt-24">
-            <FaLinkedin  />
+          <div className="flex items-center gap-6 md:gap-8 text-4xl ml-4 lg:ml-0 mt-12 md:mt-24">
+            <FaLinkedin />
             <BsTwitterX className="text-3xl" />
             <FaFacebook />
             <IoLogoInstagram className="text-5xl" />
