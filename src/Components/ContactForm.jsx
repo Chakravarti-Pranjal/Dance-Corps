@@ -2,6 +2,8 @@ import React from "react";
 import { useForm } from "react-hook-form";
 
 import contactIcon from "../../public/assets/imgs/contact.png";
+import axios from "axios";
+import toast, { Toaster } from "react-hot-toast";
 
 const ContactForm = () => {
   const {
@@ -11,8 +13,26 @@ const ContactForm = () => {
     formState: { errors },
   } = useForm();
 
-  const onSubmit = (data) => {
-    console.log(data);
+  const onSubmit = async (data) => {
+    try {
+      const response = await axios.post(
+        "http://localhost:3000/send-email",
+        data,
+        {
+          headers: {
+            "Content-Type": "application/json",
+          },
+        }
+      );
+      if (response.status === 200) {
+        toast.success("You're scheduled successfully!");
+      } else {
+        toast.error("Error sending email");
+      }
+    } catch (error) {
+      console.error("Error:", error);
+      alert("Error sending email");
+    }
     reset();
   };
 
@@ -27,11 +47,13 @@ const ContactForm = () => {
             <img src={contactIcon} alt="" className="text-center" />
             <p className="text-lg">Contact Form</p>
 
+            <Toaster position="top-right" reverseOrder={false} />
+
             <form onSubmit={handleSubmit(onSubmit)} className="w-full">
               <div className="flex flex-col md:flex-row md:gap-3 gap-0 mt-9">
                 <div className="flex flex-col w-full md:w-[48%] text-left mb-4 md:mb-0">
-                  <label htmlFor="fname" className="text-sm ml-2 mb-1">
-                    First Name
+                  <label htmlFor="firstName" className="text-sm ml-2 mb-1">
+                    First Name <sup className="text-red-500 text-sm">*</sup>
                   </label>
                   <input
                     type="text"
@@ -39,6 +61,9 @@ const ContactForm = () => {
                     className="py-3 pl-4 text-[#ADADAD] text-[12px] rounded-lg w-full border-[#E6E6E6] border"
                     {...register("firstName", { required: true })}
                   />
+                  <p className="text-[10px] text-red-500 h-1 ml-2">
+                    {errors.firstName && <span>This field is required</span>}
+                  </p>
                 </div>
                 <div className="flex flex-col w-full md:w-[48%] text-left">
                   <label htmlFor="lname" className="text-sm ml-2 mb-1">
@@ -48,7 +73,7 @@ const ContactForm = () => {
                     type="text"
                     placeholder="Last name"
                     className="py-3 pl-4 text-[#ADADAD] text-[12px] rounded-lg w-full border-[#E6E6E6] border"
-                    {...register("lastName", { required: true })}
+                    {...register("lastName", { required: false })}
                   />
                 </div>
               </div>
@@ -63,18 +88,24 @@ const ContactForm = () => {
                   className="py-3 pl-4 rounded-lg text-[12px] w-full border-[#E6E6E6] border"
                   {...register("Mob", { required: true })}
                 />
+                <p className="text-[10px] text-red-500 h-1 ml-2">
+                  {errors.Mob && <span>This field is required</span>}
+                </p>
               </div>
 
               <div className="flex flex-col text-left mt-6">
                 <label htmlFor="email" className="text-sm ml-2 mb-1">
-                  Email Address (Optional)
+                  Email Address <sup className="text-red-500 text-sm">*</sup>
                 </label>
                 <input
-                  type="text"
+                  type="email"
                   placeholder="deepakpatel@zamplia.com"
                   className="py-3 pl-4 rounded-lg text-[12px] w-full border-[#E6E6E6] border"
-                  {...register("email", { required: false })}
+                  {...register("email", { required: true })}
                 />
+                <p className="text-[10px] text-red-500 h-1 ml-2">
+                  {errors.Mob && <span>This field is required</span>}
+                </p>
               </div>
 
               <div className="flex flex-col text-left mt-6">

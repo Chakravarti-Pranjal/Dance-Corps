@@ -2,6 +2,7 @@ import React from "react";
 import { BsTwitterX } from "react-icons/bs";
 import { FaFacebook, FaLinkedin } from "react-icons/fa";
 import { IoLogoInstagram } from "react-icons/io";
+import { Link } from "react-scroll";
 
 const Footer = () => {
   return (
@@ -30,13 +31,58 @@ const Footer = () => {
         </div>
 
         {/* Company Section */}
-        <div className=" p-6 order-1 lg:order-2 lg:relative lg:left-32 lg:w-60">
+        <div className=" p-6 order-1 lg:order-2 lg:relative lg:left-32 lg:w-60 flex flex-col">
           <h3 className="text-xl md:text-2xl font-semibold">Company</h3>
-          <p className="md:mt-5">Home</p>
-          <p>About Me</p>
-          <p>Our Studio</p>
-          <p>Recreational Dance</p>
-          <p>Competitive Team</p>
+          <Link
+            to="home"
+            spy={true}
+            smooth={true}
+            offset={50}
+            duration={500}
+            className="md:mt-5 cursor-pointer"
+          >
+            Home
+          </Link>
+          <Link
+            to=""
+            spy={true}
+            smooth={true}
+            offset={50}
+            duration={500}
+            className="cursor-pointer"
+          >
+            About Me
+          </Link>
+          <Link
+            to="studio"
+            spy={true}
+            smooth={true}
+            offset={50}
+            duration={500}
+            className="cursor-pointer"
+          >
+            Our Studio
+          </Link>
+          <Link
+            to="recreational"
+            spy={true}
+            smooth={true}
+            offset={50}
+            duration={500}
+            className="cursor-pointer"
+          >
+            Recreational Dance
+          </Link>
+          <Link
+            to="team"
+            spy={true}
+            smooth={true}
+            offset={50}
+            duration={500}
+            className="cursor-pointer"
+          >
+            Competitive Team
+          </Link>
         </div>
 
         {/* Resources Section */}

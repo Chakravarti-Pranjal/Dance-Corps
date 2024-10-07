@@ -4,7 +4,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 // Optionally import other Swiper features if needed
-import { Navigation, Pagination, Autoplay } from "swiper/modules";
+import { Pagination, Autoplay } from "swiper/modules";
 
 import SlideCard from "../SlideCard";
 import pg1 from "../../public/assets/imgs/pg1.png";
@@ -28,7 +28,7 @@ const DancePrograms = () => {
       </div>
 
       <Swiper
-        modules={[Autoplay]} // Optional: Add modules for additional features
+        modules={[Autoplay, Pagination]} // Optional: Add modules for additional features
         spaceBetween={0} // Space between slides
         autoplay={{ delay: 3000, disableOnInteraction: false }} // Auto play slides every 3 seconds
         loop={true} // Infinite loop mode
@@ -36,6 +36,7 @@ const DancePrograms = () => {
           // when window width is >= 640px
           640: {
             slidesPerView: 1, // Show 1 slide for mobile devices
+            pagination: { clickable: true },
           },
           // when window width is >= 768px
           768: {

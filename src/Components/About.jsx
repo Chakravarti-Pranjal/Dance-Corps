@@ -22,19 +22,17 @@ const About = () => {
             <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-10 md:mb-5 mt-8 text-xl mb-2 ">
               Studio Overview:
             </h2>
-            <p className="lg:leading-7 md:text-[15px] md:text-left text-justify">
+            <p className="lg:leading-7 md:text-left md:text-lg text-justify">
               Founded with a passion for dance, our studio has been serving the{" "}
               <br className=" hidden" />
               community for over 10 years. We offer a wide variety of classes
-              for all <br className=" hidden" /> ages and skill levels,
-              from beginners to advanced dancers. Our goal{" "}
-              <br className=" hidden" /> is to inspire confidence,
-              creativity, and discipline through the art of{" "}
-              <br className=" hidden" /> dance. With our dedicated
-              instructors, modern facilities, and{" "}
-              <br className=" hidden" /> welcoming community, we create
-              a space where students can <br className=" hidden" />{" "}
-              thrive and express themselves.
+              for all <br className=" hidden" /> ages and skill levels, from
+              beginners to advanced dancers. Our goal <br className=" hidden" />{" "}
+              is to inspire confidence, creativity, and discipline through the
+              art of <br className=" hidden" /> dance. With our dedicated
+              instructors, modern facilities, and <br className=" hidden" />{" "}
+              welcoming community, we create a space where students can{" "}
+              <br className=" hidden" /> thrive and express themselves.
             </p>
             <hr className="lg:mt-20  md:hidden" />
 

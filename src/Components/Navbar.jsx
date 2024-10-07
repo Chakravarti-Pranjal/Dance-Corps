@@ -21,7 +21,7 @@ const Navbar = () => {
   }, [menuRef]);
 
   return (
-    <div className="w-full bg-black text-[#8D8B8B] stiky  ">
+    <div className="w-full bg-black text-[#8D8B8B] sticky z-50   top-0">
       <div className="py-2 px-8 flex items-center xl:w-[1400px] justify-between mx-auto md:px-3">
         {/* Logo */}
         <div className="2xl:px-0 lg:pl-20 2xl:w-32 lg:w-44 md:w-20 w-16">
@@ -34,7 +34,7 @@ const Navbar = () => {
             to="home"
             spy={true}
             smooth={true}
-            offset={50}
+            offset={-1000}
             duration={500}
             className="flex flex-col hover:text-[#FFD233]"
           >
@@ -44,7 +44,7 @@ const Navbar = () => {
             to="studio"
             spy={true}
             smooth={true}
-            offset={50}
+            offset={0}
             duration={500}
             className="flex flex-col hover:text-[#FFD233]"
           >
@@ -54,7 +54,7 @@ const Navbar = () => {
             to="recreational"
             spy={true}
             smooth={true}
-            offset={50}
+            offset={0}
             duration={500}
             className="flex flex-col hover:text-[#FFD233]"
           >
@@ -64,7 +64,7 @@ const Navbar = () => {
             to="team"
             spy={true}
             smooth={true}
-            offset={50}
+            offset={0}
             duration={500}
             className="flex flex-col hover:text-[#FFD233]"
           >
@@ -74,7 +74,7 @@ const Navbar = () => {
             to="gallery"
             spy={true}
             smooth={true}
-            offset={0}
+            offset={-100}
             duration={500}
             className="flex flex-col hover:text-[#FFD233]"
           >
@@ -84,7 +84,7 @@ const Navbar = () => {
             to="news"
             spy={true}
             smooth={true}
-            offset={50}
+            offset={0}
             duration={500}
             className="flex flex-col hover:text-[#FFD233]"
           >
@@ -94,8 +94,8 @@ const Navbar = () => {
             to="Contact"
             spy={true}
             smooth={true}
-            offset={80}
-            duration={3000}
+            offset={0}
+            duration={1000}
             className="flex flex-col hover:text-[#FFD233]"
           >
             Contact Us
@@ -103,7 +103,7 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Menu Icon */}
-        <div className="relative">
+        <div className="relative z-50">
           <CgMenuRound
             className="md:hidden text-5xl text-[#454545] cursor-pointer"
             onClick={() => setOpen(!open)} // Toggle mobile menu
@@ -119,7 +119,7 @@ const Navbar = () => {
                 to="home"
                 spy={true}
                 smooth={true}
-                offset={50}
+                offset={-1000}
                 duration={500}
                 className="flex flex-col hover:text-[#FFD233]"
                 onClick={() => setOpen(false)} // Close menu when navlink is clicked
@@ -130,7 +130,7 @@ const Navbar = () => {
                 to="studio"
                 spy={true}
                 smooth={true}
-                offset={50}
+                offset={-50}
                 duration={500}
                 className="flex flex-col hover:text-[#FFD233]"
                 onClick={() => setOpen(false)} // Close menu when navlink is clicked
@@ -141,7 +141,7 @@ const Navbar = () => {
                 to="recreational"
                 spy={true}
                 smooth={true}
-                offset={50}
+                offset={0}
                 duration={500}
                 className="flex flex-col hover:text-[#FFD233]"
                 onClick={() => setOpen(false)} // Close menu when navlink is clicked
@@ -152,7 +152,7 @@ const Navbar = () => {
                 to="team"
                 spy={true}
                 smooth={true}
-                offset={50}
+                offset={0}
                 duration={500}
                 className="flex flex-col hover:text-[#FFD233]"
                 onClick={() => setOpen(false)} // Close menu when navlink is clicked
@@ -174,7 +174,7 @@ const Navbar = () => {
                 to="news"
                 spy={true}
                 smooth={true}
-                offset={50}
+                offset={0}
                 duration={500}
                 className="flex flex-col hover:text-[#FFD233]"
                 onClick={() => setOpen(false)} // Close menu when navlink is clicked

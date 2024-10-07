@@ -77,7 +77,7 @@ const DanceGallery = () => {
           )}
         </div>
       </div>
-      <button className="rounded-full italic  absolute right-64  border-[#FFD233] border  px-8 md:py-4 py-2  text-yellow-400 hover:bg-yellow-400 hover:text-black  lg:mt-12 lg:text-xl md:mt-8 mt-8">
+      <button className="rounded-full italic  absolute right-64  border-[#FFD233] border  md:px-8 md:py-4 py-2 px-4  text-yellow-400 hover:bg-yellow-400 hover:text-black  lg:mt-12 lg:text-xl md:mt-8 mt-8">
         See More
       </button>
     </div>

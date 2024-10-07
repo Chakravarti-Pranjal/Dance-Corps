@@ -25,8 +25,7 @@ const Team = () => {
           />
         </div>
 
-
-        <div className="flex flex-col items-center justify-center   md:mx-auto text-left md:px-5 md:gap-5 md:mt-20 md:flex-row md:order-2 order-1 mx-8 mt-24">
+        <div className="flex flex-col items-center justify-center   md:mx-12 text-left md:px-5 md:gap-5 md:mt-20 md:flex-row md:order-2 order-1 mx-8 mt-24">
           <div className=" relative bottom-11">
             <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-6 md:mb-5 text-3xl mb-5 ">
               Competitive Team

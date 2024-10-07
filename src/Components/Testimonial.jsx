@@ -28,7 +28,7 @@ const Testimonial = () => {
             showThumbs={false} // Hide thumbnails
             showStatus={false} // Hide status bar (slide numbers)
             showIndicators={false}
-            interval={3000} // Set interval between slide transitions
+            interval={2000} // Set interval between slide transitions
             transitionTime={0}
             renderArrowPrev={(clickHandler, hasPrev) =>
               hasPrev && (
