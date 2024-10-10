@@ -56,7 +56,7 @@ const DanceGallery = () => {
           {/* Modal to display the image */}
           {selectedImage && (
             <div
-              className="bg-black bg-opacity-50 rounded-[3rem] items-center z-50 absolute top-0 left-0  flex justify-center  w-full h-full"
+              className=" rounded-[3rem] items-center z-50 absolute top-0 left-0  flex justify-center  w-full h-full"
               onClick={closeModal}
             >
               <div>

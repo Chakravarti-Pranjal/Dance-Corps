@@ -1,6 +1,6 @@
 import React from "react";
 import { FaCheck } from "react-icons/fa";
-import gridImage from "../../public/assets/imgs/grid1.svg";
+import gridImage from "../../public/assets/imgs/about.svg";
 
 const About = () => {
   return (
@@ -23,23 +23,31 @@ const About = () => {
               Studio Overview:
             </h2>
             <p className="lg:leading-7 md:text-left md:text-lg text-justify">
-              Founded with a passion for dance, our studio has been serving the{" "}
-              <br className=" hidden" />
-              community for over 10 years. We offer a wide variety of classes
-              for all <br className=" hidden" /> ages and skill levels, from
-              beginners to advanced dancers. Our goal <br className=" hidden" />{" "}
-              is to inspire confidence, creativity, and discipline through the
-              art of <br className=" hidden" /> dance. With our dedicated
-              instructors, modern facilities, and <br className=" hidden" />{" "}
-              welcoming community, we create a space where students can{" "}
-              <br className=" hidden" /> thrive and express themselves.
+              At The Dance Corps, we take pride in unlocking potential and
+              igniting <br className=" hidden " />
+              creativity in every student. Our mission is to nurture a passion
+              for <br className=" hidden" /> dance by providing an outlet for
+              self-expression and artistic growth.
+            </p>
+            <p className="lg:leading-7 md:text-left md:text-lg text-justify mt-5">
+              At TDC we’re dedicated to helping students reach their full
+              potential <br className=" hidden " />
+              by stimulating their minds, positively challenging their
+              abilities, and <br className=" hidden " />
+              supporting them in achieving their goals. Beyond offering{" "}
+              <br className=" hidden " />
+              professional-level training, we strive to create an environment
+              that <br className=" hidden " />
+              fosters team spirit and imparts life lessons that extend far
+              beyond <br className=" hidden " />
+              the stage, preparing students for success in all areas of life.
             </p>
             <hr className="lg:mt-20  md:hidden" />
 
-            <h2 className="lg:text-5xl font-bold lg:mb-10 lg:mt-8 md:mt-10 md:mb-5 md:text-3xl mt-10 text-xl mb-3">
+            <h2 className="lg:text-5xl font-bold lg:mb-10 lg:mt-12 md:mt-10 md:mb-5 md:text-3xl mt-10 text-xl mb-3">
               Why Choose Us?
             </h2>
-            <div className="leading-10">
+            <div className="leading-10 text-lg">
               <p className="flex gap-3 md:items-center lg:leading-10  md:leading-5 ">
                 <FaCheck className=" bg-green-600 text-white p-1 text-lg rounded-full lg:top-0 relative md:bottom-2  top-3" />
                 Certified instructors with years of experience

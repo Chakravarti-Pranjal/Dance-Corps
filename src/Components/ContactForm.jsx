@@ -16,7 +16,7 @@ const ContactForm = () => {
   const onSubmit = async (data) => {
     try {
       const response = await axios.post(
-        "http://localhost:4000/send-email",
+        "http://danceapi.surveypathshala.com/api/contact-us",
         data,
         {
           headers: {
@@ -119,10 +119,10 @@ const ContactForm = () => {
                   className="py-3 pl-4 rounded-lg text-[12px] w-full border-[#E6E6E6] border"
                   {...register("danceType", { required: true })}
                 >
+                  <option value="hiphop">Hip-Hop</option>
                   <option value="salsa">Salsa</option>
                   <option value="ballet">Ballet</option>
                   <option value="jazz">Jazz</option>
-                  <option value="hiphop">Hip-Hop</option>
                   <option value="latin">Latin</option>
                 </select>
               </div>

@@ -7,10 +7,12 @@ import "swiper/css/pagination";
 import { Pagination, Autoplay } from "swiper/modules";
 
 import SlideCard from "../SlideCard";
-import pg1 from "../../public/assets/imgs/pg1.png";
-import pg2 from "../../public/assets/imgs/pg2.png";
-import pg3 from "../../public/assets/imgs/pg3.png";
-import pg4 from "../../public/assets/imgs/pg4.png";
+import pg1 from "../../public/assets/imgs/pg1.svg";
+import pg2 from "../../public/assets/imgs/pg2.svg";
+import pg3 from "../../public/assets/imgs/pg3.svg";
+import pg4 from "../../public/assets/imgs/pg4.svg";
+import pg5 from "../../public/assets/imgs/pg5.svg";
+import pg6 from "../../public/assets/imgs/pg6.svg";
 
 const DancePrograms = () => {
   return (
@@ -56,40 +58,49 @@ const DancePrograms = () => {
           <SlideCard
             img={pg1}
             tag="New"
-            title="Ballet for All Ages"
-            subtitle="Learn the grace and precision of ballet in our structured classes designed for beginners to advanced dancers."
+            title="Pre-Dance/Kinder Dance"
+            subtitle="Designed for children ages 2–4, this introductory class helps develop rhythm, balance, and coordination. Basic jazz and ballet fundamentals are taught in a fun and engaging way."
           />
         </SwiperSlide>
 
         <SwiperSlide>
           <SlideCard
             img={pg2}
-            title="Jazz Dance"
-            subtitle="Move to the beat with our high-energy jazz classes. Perfect for anyone looking to learn a dynamic and exciting dance routine."
+            title="Lyrical [Ages 13+]"
+            subtitle="A blend of ballet's elegance and jazz's strength, this class develops control, balance, and emotional expression through musical interpretation."
           />
         </SwiperSlide>
 
         <SwiperSlide>
           <SlideCard
             img={pg3}
-            title="Hip-Hop Dance"
-            subtitle="Move to the beat with our high-energy hip-hop classes. Perfect for anyone looking to learn a dynamic and exciting dance routine."
+            title="Jazz"
+            subtitle="An energetic class focused on improving technique, stamina, and flexibility. Students explore a variety of jazz styles, from contemporary to funk."
           />
         </SwiperSlide>
 
         <SwiperSlide>
           <SlideCard
             img={pg4}
-            title="Latin Dance Styles"
-            subtitle="Learn the grace and precision of ballet in our structured classes designed for beginners to advanced dancers."
+            title="Hip Hop (Ages 5+)"
+            subtitle="A high-energy class that boosts physical fitness, rhythm, and self-confidence. Dance to the latest music and master the moves you see in today’s music videos!"
           />
         </SwiperSlide>
 
         <SwiperSlide>
           <SlideCard
-            img={pg3}
-            title="Hip-Hop Dance"
-            subtitle="Move to the beat with our high-energy hip-hop classes. Perfect for anyone looking to learn a dynamic and exciting dance routine."
+            img={pg5}
+            title="Ballet"
+            subtitle="Taught using the Royal Academy of Dance method, our ballet classes enhance poise, grace, and balance. Ballet provides the essential technical foundation for all dance styles. Anyone interested in pursuing dance at a competitive level MUST take
+ballet classes."
+          />
+        </SwiperSlide>
+
+        <SwiperSlide>
+          <SlideCard
+            img={pg6}
+            title="Acrobatics (ages 5+)"
+            subtitle="A fusion of dance and gymnastics, this class focuses on developing acrobatic and gymnastic skills with a strong emphasis on strength and flexibility."
           />
         </SwiperSlide>
       </Swiper>

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { GoArrowUpRight } from "react-icons/go";
 
 import instructor1 from "../../public/assets/imgs/instructor1.svg";
@@ -34,12 +34,21 @@ const tutors = [
 ];
 
 const Instructors = () => {
+  const [selectedCard, setSelectedCard] = useState(null);
+
+  const closeModal = () => {
+    setSelectedCard(null);
+  };
+
   return (
-    <div className="w-full md:py-28 pb- text-center md:pb-52 py-20">
+    <div className="w-full md:py-28 pb- text-center md:pb-52 py-20 relative">
       <h1 className="md:text-6xl font-bold text-[2.2rem]">
         Meet Our Talented <p className="md:mt-2 -mt-2">Instructors</p>
       </h1>
-      <div className="flex  justify-around  md:overflow-x-hidden overflow-x-scroll custom-scrollbar  w-full h-full lg:w-[1350px] md:gap-0 mx-auto py-10 px-10 gap-10">
+      <div
+        className="flex  justify-around cursor-pointer  md:overflow-x-hidden overflow-x-scroll custom-scrollbar  w-full h-full lg:w-[1350px] md:gap-0 mx-auto py-10 px-10 gap-10"
+        onClick={() => setSelectedCard(true)}
+      >
         {tutors.map((item, index) => (
           <div
             key={index}
@@ -63,13 +72,56 @@ const Instructors = () => {
                 <p className="text-[#9B9B9B] text-sm">{item.role}</p>
                 <p className="text-[#9B9B9B] text-sm">{item.about}</p>
                 <p className="cursor-pointer text-[#FFD233] text-base flex items-center justify-center pt-2 gap-1 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-in-out delay-100">
-                  Read more <GoArrowUpRight />
+                  Read Bio <GoArrowUpRight />
                 </p>
               </div>
             </div>
           </div>
         ))}
       </div>
+
+      {/* Modal to display instructor details */}
+      {selectedCard && (
+        <div
+          className="w-full z-50 absolute top-0 left-0 flex justify-center h-full items-center"
+          onClick={closeModal}
+        >
+          <div className="xl:w-[28vw] md:w-1/2 w-full mx-5 md:mx-auto shadow rounded-3xl">
+            <div className=" bg-[#FFD53C] py-[4vh] rounded-tr-3xl rounded-tl-3xl flex items-center justify-center">
+              <div className="border-8 border-[#FFE37F] rounded-full ">
+                <img
+                  src={instructor1}
+                  alt=""
+                  className="rounded-full w-36 h-36 object-cover"
+                />
+              </div>
+            </div>
+            <div className="bg-white rounded-br-3xl rounded-bl-3xl p-8 text-start">
+              <h2 className="text-2xl font-semibold">Ms. Aja</h2>
+              <p className="text-[#707070] mb-5">Instructor batata Program</p>
+              <p>
+                Aja Sulack started dancing at five years old and continued
+                taking dance classes or performing in dance groups or choirs
+                through college. This love of dance led her to take a Jazzercise
+                class in 2006 and she was immediately hooked.
+              </p>
+              <p className="my-6">
+                As someone who didn’t like to work out, Jazzercise was perfect
+                because it didn’t feel like a workout -{" "}
+              </p>
+              <p>
+                {" "}
+                Looking to expand her dance fitness instructor options, she
+                became a SHiNE Dance Fitness instructor in 2024. Her main goals
+                as a fitness instructor are to give you an amazing workout, but
+                to also have a ton of fun regardless of your fitness level and
+                dance abilities. Her daughter started dancing at DAU in 2021 and
+                Aja quickly followed,
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
