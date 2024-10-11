@@ -2,7 +2,7 @@ import React from "react";
 
 const SlideCard = ({ img, title, subtitle, tag }) => {
   return (
-    <div className="w-[22.8rem] sm:w-[23.5rem]  2xl:w-[28.5rem] lg:w-[25.8rem] mx-auto relative group">
+    <div className="w-[22.8rem] sm:w-[23.5rem]  2xl:w-[28rem] lg:w-[25rem] mx-auto relative group">
       {/* Responsive Image */}
       <img
         src={img}

@@ -9,6 +9,9 @@ export default {
 
         "custom-gradient2":
           "linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 10) 100%)",
+
+        "custom-gradient3":
+          "linear-gradient(to bottom, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.8) 50%, rgba(0, 0, 0, 1) 100% )",
       },
     },
   },

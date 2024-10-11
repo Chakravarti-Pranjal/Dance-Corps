@@ -4,6 +4,7 @@ import recreate2 from "../../public/assets/imgs/recreate2.svg";
 import icon1 from "../../public/assets/imgs/icon1.png";
 import icon2 from "../../public/assets/imgs/icon2.png";
 import icon3 from "../../public/assets/imgs/icon3.png";
+import { NavLink } from "react-router-dom";
 
 const RecreationalDance = () => {
   return (
@@ -73,9 +74,11 @@ const RecreationalDance = () => {
             <br className="md:block hidden" /> dance.
           </p> */}
 
-          <button className="rounded-full  bg-[#FFD233] border block hover:bg-yellow-500  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8 my-6">
-            Learn More
-          </button>
+          <NavLink to="/recreational-dance">
+            <button className="rounded-full  bg-[#FFD233] border block hover:bg-yellow-500  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8 my-6">
+              Learn More
+            </button>
+          </NavLink>
         </div>
         <div className="relative  group mx-9 md:mx-0 ">
           <img

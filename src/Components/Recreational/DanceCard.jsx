@@ -1,0 +1,38 @@
+import React from "react";
+import { FaStar } from "react-icons/fa";
+
+const DanceCard = ({ img, title, subtitle }) => {
+  return (
+    <div className="border border-[#FFD233] rounded-3xl overflow-hidden  max-w-sm mx-auto">
+      {/* Image container */}
+      <div className="pb-2">
+        <img src={img} alt="Ballet Class" className="w-full  rounded-3xl " />
+      </div>
+
+      {/* Content container */}
+      <div className="p-4">
+        {/* Title and Rating */}
+        <div className="flex justify-between items-center mb-2">
+          <h3 className="text-2xl font-semibold">{title}</h3>
+          <span className="flex">
+            <FaStar className="text-[#FFD233]" />
+            <FaStar className="text-[#FFD233]" />
+            <FaStar className="text-[#FFD233]" />
+            <FaStar className="text-[#FFD233]" />
+            <FaStar className="text-gray-300" />
+          </span>
+        </div>
+
+        {/* Description */}
+        <p className="text-sm text-gray-600 mb-4">{subtitle}</p>
+
+        {/* Button */}
+        <button className="bg-[#FFC700] text-white py-2 px-6 rounded-full ">
+          Book Class
+        </button>
+      </div>
+    </div>
+  );
+};
+
+export default DanceCard;

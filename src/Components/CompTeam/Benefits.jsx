@@ -1,0 +1,85 @@
+import React from "react";
+import team1 from "../../../public/assets/imgs/team1.svg";
+import check from "../../../public/assets/imgs/check.svg";
+
+const Benefits = () => {
+  return (
+    <div
+      className="w-full text-center  pb-20  overflow-x-hidden bg-[#F9F9F9] "
+      name="recreational"
+      id="recreational"
+    >
+      <div className="flex flex-col items-center gap-24  justify-center   w-full   2xl:w-[1400px] lg:w-[1250px] mx-auto text-left md:px-5 md:mt-20 md:flex-row">
+        <div className="relative  group mx-9 md:mx-0  w-[35%]">
+          <img src={team1} alt="recreatation image " />
+        </div>
+        <div className=" md:mx-0  mx-8 ">
+          <h2 className="lg:text-5xl md:text-3xl text-[2.2rem] mb-4 font-bold lg:mb-6 md:mb-5 ">
+            Benefits of Competitive <br /> Dance:
+          </h2>
+          <div className="mt-12">
+            <div className="flex gap-8  my-7">
+              <div>
+                <img src={check} alt="" className="w-8" />
+              </div>
+              <p>
+                <span className="font-semibold">
+                  Professional-Level Training:{" "}
+                </span>
+                Enjoy dancing in a <br /> relaxed, no-pressure atmosphere
+                focused on <br /> creativity and enjoyment.
+              </p>
+            </div>
+            <div className="flex gap-8  my-7">
+              <div>
+                <img src={check} alt="" className="w-8" />
+              </div>
+              <p>
+                <span className="font-semibold"> Teamwork & Camaraderie: </span>
+                Classes are open to <br />
+                beginners and experienced dancers of all ages.
+              </p>
+            </div>
+
+            <div className="flex gap-8  my-7">
+              <div>
+                <img src={check} alt="" className="w-8" />
+              </div>
+              <p>
+                <span className="font-semibold">
+                  Performance Opportunities:{" "}
+                </span>
+                Try various dance styles <br /> like ballet, jazz, hip-hop, and
+                contemporary to find <br /> your favorite.
+              </p>
+            </div>
+            <div className="flex gap-8  my-7">
+              <div>
+                <img src={check} alt="" className="w-8" />
+              </div>
+              <p>
+                <span className="font-semibold">
+                  Build Confidence & Social Skills:{" "}
+                </span>
+                Boost self-esteem <br /> and make new friends in a supportive
+                group setting.
+              </p>
+            </div>
+            <div className="flex gap-8  my-7">
+              <div>
+                <img src={check} alt="" className="w-8" />
+              </div>
+              <p>
+                <span className="font-semibold">Personal Growth: </span>
+                Stay active and improve flexibility, <br /> strength, and
+                coordination through enjoyable <br /> movement.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Benefits;

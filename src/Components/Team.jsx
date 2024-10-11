@@ -4,6 +4,7 @@ import team2 from "../../public/assets/imgs/team2.svg";
 import icon1 from "../../public/assets/imgs/icon1.png";
 import icon4 from "../../public/assets/imgs/icon4.png";
 import icon5 from "../../public/assets/imgs/icon5.png";
+import { NavLink } from "react-router-dom";
 
 const Team = () => {
   return (
@@ -102,9 +103,11 @@ const Team = () => {
               </p>
             </div> */}
 
-            <button className="rounded-full  bg-[#FFD233] hover:bg-yellow-500 border block  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8 mt-6">
-              Learn More
-            </button>
+            <NavLink to="/competitive-team">
+              <button className="rounded-full  bg-[#FFD233] hover:bg-yellow-500 border block  px-8 py-3 text-black lg:mt-8 lg:text-xl md:mt-8 mt-6">
+                Learn More
+              </button>
+            </NavLink>
           </div>
         </div>
       </div>

@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import logo from "../../public/assets/imgs/logo.svg";
 import { Link } from "react-scroll";
 import { CgMenuRound } from "react-icons/cg";
+import { NavLink } from "react-router-dom";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
@@ -25,21 +26,17 @@ const Navbar = () => {
       <div className="py-2 px-8 flex items-center xl:w-[1400px] justify-between mx-auto md:px-3">
         {/* Logo */}
         <div className="2xl:px-0 lg:pl-20 2xl:w-32 lg:w-44 md:w-20 w-16">
-          <img src={logo} alt="logo" />
+          <NavLink to="/">
+            {" "}
+            <img src={logo} alt="logo" />
+          </NavLink>
         </div>
 
         {/* Desktop Links */}
         <div className="cursor-pointer lg:gap-7 lg:text-base md:text-[13px] md:gap-3 hidden md:flex ">
-          <Link
-            to="home"
-            spy={true}
-            smooth={true}
-            offset={-1000}
-            duration={500}
-            className="flex flex-col hover:text-[#FFD233]"
-          >
+          <NavLink to="/" className="flex flex-col hover:text-[#FFD233]">
             Home
-          </Link>
+          </NavLink>
           <Link
             to="studio"
             spy={true}
