@@ -5,7 +5,8 @@ import ContactUs from "../Components/ContactUs";
 import Testimonial from "../Components/Testimonial";
 import CompAbout from "../Components/CompTeam/CompAbout";
 
-import hero from "../../public/assets/imgs/comp.svg";
+const hero =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/comp.svg";
 import Benefits from "../Components/CompTeam/Benefits";
 import Coaches from "../Components/CompTeam/Coaches";
 import DanceTeam from "../Components/CompTeam/DanceTeam";

@@ -1,10 +1,14 @@
 import React from "react";
 import TeamCard from "./TeamCard";
 
-import cardImg1 from "../../../public/assets/imgs/cardImg1.svg";
-import cardImg2 from "../../../public/assets/imgs/cardImg2.svg";
-import cardImg3 from "../../../public/assets/imgs/cardImg3.svg";
-import cardImg4 from "../../../public/assets/imgs/cardImg4.svg";
+const cardImg1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/cardImg1.svg";
+const cardImg2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/cardImg2.svg";
+const cardImg3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/cardImg3.svg";
+const cardImg4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/cardImg4.svg";
 
 const Coaches = () => {
   return (

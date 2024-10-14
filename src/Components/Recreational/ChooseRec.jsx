@@ -1,6 +1,8 @@
 import React from "react";
-import image from "../../../public/assets/imgs/whyRec.svg";
-import icon from "../../../public/assets/imgs/why.svg";
+const image =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/whyRec.svg";
+const icon =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/why.svg";
 
 const ChooseRec = () => {
   return (

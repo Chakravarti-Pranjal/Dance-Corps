@@ -1,14 +1,22 @@
 import React from "react";
 import DanceCard from "./DanceCard";
 
-import class1 from "../../../public/assets/imgs/class1.svg";
-import class2 from "../../../public/assets/imgs/class2.svg";
-import class3 from "../../../public/assets/imgs/class3.svg";
-import class4 from "../../../public/assets/imgs/class4.svg";
-import class5 from "../../../public/assets/imgs/class5.svg";
-import class6 from "../../../public/assets/imgs/class6.svg";
-import class7 from "../../../public/assets/imgs/class7.svg";
-import class8 from "../../../public/assets/imgs/class8.svg";
+const class1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/class1.svg";
+const class2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/class2.svg";
+const class3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/class3.svg";
+const class4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/class4.svg";
+const class5 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/class5.svg";
+const class6 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/class6.svg";
+const class7 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/class7.svg";
+const class8 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/class8.svg";
 
 const DanceStyle = () => {
   return (

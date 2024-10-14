@@ -1,10 +1,14 @@
 import React, { useState } from "react";
 import { GoArrowUpRight } from "react-icons/go";
 
-import instructor1 from "../../public/assets/imgs/instructor1.svg";
-import instructor2 from "../../public/assets/imgs/instructor2.svg";
-import instructor3 from "../../public/assets/imgs/instructor3.svg";
-import instructor4 from "../../public/assets/imgs/instructor4.svg";
+const instructor1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/instructor1.svg";
+const instructor2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/instructor2.svg";
+const instructor3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/instructor3.svg";
+const instructor4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/instructor4.svg";
 
 const tutors = [
   {
@@ -86,13 +90,13 @@ const Instructors = () => {
           className="w-full z-50 absolute top-0 left-0 flex justify-center h-full items-center"
           onClick={closeModal}
         >
-          <div className="xl:w-[28vw] md:w-1/2 w-full mx-5 md:mx-auto shadow rounded-3xl">
-            <div className=" bg-[#FFD53C] py-[4vh] rounded-tr-3xl rounded-tl-3xl flex items-center justify-center">
+          <div className="xl:w-[27vw] md:w-1/2 w-full mx-5 md:mx-auto shadow-lg rounded-[2.5rem]  pb-32">
+            <div className=" bg-[#FFD53C] py-[4vh] rounded-tr-[2.5rem] rounded-tl-[2.5rem] flex items-center justify-center">
               <div className="border-8 border-[#FFE37F] rounded-full ">
                 <img
                   src={instructor1}
                   alt=""
-                  className="rounded-full w-36 h-36 object-cover"
+                  className="rounded-full w-32 h-32 object-cover"
                 />
               </div>
             </div>

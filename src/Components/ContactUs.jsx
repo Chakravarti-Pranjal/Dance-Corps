@@ -1,8 +1,11 @@
 import React from "react";
 
-import phone from "../../public/assets/imgs/phone.png";
-import email from "../../public/assets/imgs/mail.png";
-import location from "../../public/assets/imgs/location.png";
+const phone =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/phone.png";
+const email =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/mail.png";
+const location =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/location.png";
 
 const ContactUs = () => {
   return (

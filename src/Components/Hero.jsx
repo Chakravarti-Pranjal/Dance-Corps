@@ -1,5 +1,6 @@
 import React from "react";
-import heroVideo from "../../public/assets/videos/hero-video.mp4";
+const heroVideo =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/videos/hero-video.mp4";
 
 const Hero = () => {
   return (

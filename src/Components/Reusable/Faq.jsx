@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { FaChevronDown, FaChevronUp } from "react-icons/fa"; // Import icons for dropdown
-import icon from "../../../public/assets/imgs/faq.svg";
+const icon =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/faq.svg";
 import { faqs } from "./Faq";
 const Faq = () => {
   const [openIndex, setOpenIndex] = useState(null);
@@ -22,7 +23,7 @@ const Faq = () => {
       <div className=" w-full text-center  mx-auto  my-20" id="faq" name="faq">
         <div className="lg:w-[1100px]  mx-auto pb-10 ">
           {/* faq question and answers */}
-          <div className="bg-[#F8F8F8]  pb-20 rounded-[5.5rem]  shadow-slate-100 shadow-sm md:p-12 p-2 mt-2  lg:mx-auto md:mx-4 ">
+          <div className="bg-[#F8F8F8]  pb-20 md:rounded-[5.5rem]  shadow-slate-100 shadow-sm md:p-12 p-2 mt-2  lg:mx-auto md:mx-4 ">
             <div className="  py-10  ">
               <h2 className="md:text-6xl font-bold text-4xl">
                 Frequently asked <br /> questions

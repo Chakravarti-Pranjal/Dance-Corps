@@ -1,9 +1,15 @@
 import React from "react";
-import recreate from "../../public/assets/imgs/recreate1.svg";
-import recreate2 from "../../public/assets/imgs/recreate2.svg";
-import icon1 from "../../public/assets/imgs/icon1.png";
-import icon2 from "../../public/assets/imgs/icon2.png";
-import icon3 from "../../public/assets/imgs/icon3.png";
+
+const recreate =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/recreate1.svg";
+const recreate2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/recreate2.svg";
+const icon1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon1.png";
+const icon2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon2.png";
+const icon3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon3.png";
 import { NavLink } from "react-router-dom";
 
 const RecreationalDance = () => {

@@ -9,9 +9,10 @@ const Landing = ({ img, title, subTitle, btnText }) => {
         </div>
       </div>
       <div className="w-full bg-custom-gradient3 px-18 py-20  z-40 text-center relative flex flex-col gap-2  lg:leading-10 md:leading-8 lg:h-[860px] lg:bottom-[860px] md:bottom-[860px] md:h-[550px] bottom-[880px] ">
-        <h1 className="font-extrabold md:mb-3 2xl:text-7xl lg:pt-64 md:text-[3.5rem] md:pt-24 text-[1.8rem] mt-48 w-1/2 mx-auto">
+        <h1 className="font-extrabold md:mb-3 2xl:text-7xl lg:pt-64 md:text-[3.5rem] md:pt-24 text-[1.8rem] mt-48 lg:w-5/12 leading-relaxed lg:leading-[4rem] mx-auto">
           {title}
         </h1>
+
         <i className="lg:text-2xl md:text-[1.4rem] text-[14px] px-20 lg:my-0 md:-my-3">
           {subTitle}
         </i>

@@ -1,14 +1,25 @@
 import React, { useState } from "react";
-import iphone from "../../public/assets/imgs/iphone.svg";
 
-import insta1 from "../../public/assets/imgs/insta1.svg";
-import insta2 from "../../public/assets/imgs/insta2.svg";
-import insta3 from "../../public/assets/imgs/insta3.svg";
-import gradient from "../../public/assets/imgs/gradient.svg";
-import video1 from "../../public/assets/videos/insta1.mp4";
-import video2 from "../../public/assets/videos/insta2.mp4";
-import video3 from "../../public/assets/videos/insta3.mp4";
-import video4 from "../../public/assets/videos/insta4.mp4";
+const iphone =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/iphone.svg";
+
+const insta1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/insta1.svg";
+const insta2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/insta2.svg";
+const insta3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/insta3.svg";
+const gradient =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gradient.svg";
+const video1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/videos/insta1.mp4";
+const video2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/videos/insta2.mp4";
+const video3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/videos/insta3.mp4";
+const video4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/videos/insta4.mp4";
+
 import { PiInstagramLogoBold } from "react-icons/pi";
 import { NavLink } from "react-router-dom";
 import Iphone from "./Iphone";

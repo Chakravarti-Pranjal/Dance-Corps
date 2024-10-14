@@ -1,5 +1,6 @@
 import React from "react";
-import recreate from "../../../public/assets/imgs/aboutRec.svg";
+const recreate =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/aboutRec.svg";
 
 const AboutRecDance = () => {
   return (

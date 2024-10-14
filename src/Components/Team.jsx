@@ -1,9 +1,14 @@
 import React from "react";
-import team1 from "../../public/assets/imgs/team1.svg";
-import team2 from "../../public/assets/imgs/team2.svg";
-import icon1 from "../../public/assets/imgs/icon1.png";
-import icon4 from "../../public/assets/imgs/icon4.png";
-import icon5 from "../../public/assets/imgs/icon5.png";
+const team1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/team1.svg";
+const team2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/team2.svg";
+const icon1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon1.svg";
+const icon4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon4.svg";
+const icon5 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon5.svg";
 import { NavLink } from "react-router-dom";
 
 const Team = () => {

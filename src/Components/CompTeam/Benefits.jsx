@@ -1,6 +1,9 @@
 import React from "react";
-import team1 from "../../../public/assets/imgs/team1.svg";
-import check from "../../../public/assets/imgs/check.svg";
+
+const team1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/team1.svg";
+const check =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/check.svg";
 
 const Benefits = () => {
   return (

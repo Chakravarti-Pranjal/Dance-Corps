@@ -1,5 +1,7 @@
 import React from "react";
-import stars from "../../public/assets/imgs/stars.png";
+
+const stars =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/stars.png";
 
 const TestimonialCard = ({ img, name, about }) => {
   return (

@@ -1,6 +1,8 @@
 import React from "react";
 import { FaCheck } from "react-icons/fa";
-import gridImage from "../../public/assets/imgs/about.svg";
+
+const gridImage =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/about.svg";
 
 const About = () => {
   return (

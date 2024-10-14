@@ -1,12 +1,35 @@
 import React, { useState } from "react";
-import galleryImg1 from "../../public/assets/imgs/gall1.svg";
-import galleryImg2 from "../../public/assets/imgs/gall2.svg";
-import galleryImg3 from "../../public/assets/imgs/gall3.svg";
-import galleryImg4 from "../../public/assets/imgs/gall4.svg";
-import galleryImg5 from "../../public/assets/imgs/gall5.svg";
-import galleryImg6 from "../../public/assets/imgs/gall6.svg";
-import galleryImg7 from "../../public/assets/imgs/gall7.svg";
-import galleryImg8 from "../../public/assets/imgs/gall8.svg";
+const galleryImg1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall1.svg";
+const galleryImg2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall2.svg";
+const galleryImg3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall3.svg";
+const galleryImg4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall4.svg";
+const galleryImg5 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall5.svg";
+const galleryImg6 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall6.svg";
+const galleryImg7 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall7.svg";
+const galleryImg8 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall8.svg";
+
+const gall1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall11.jpg";
+const gall2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall12.jpg";
+const gall3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall13.jpg";
+const gall4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall14.jpg";
+const gall5 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall15.jpg";
+const gall7 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall17.jpg";
+const gall8 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/gall18.jpg";
 
 const DanceGallery = () => {
   const [selectedImage, setSelectedImage] = useState(null);
@@ -27,28 +50,28 @@ const DanceGallery = () => {
         </p>
         <div className="mx-auto  xl:w-[70vw]  md:mt-20 mt-10 cursor-pointer relative">
           <div className="grid lg:grid-cols-4 md:grid-cols-3 grid-cols-2 mx-4 gap-5">
-            <div onClick={() => setSelectedImage(galleryImg1)}>
+            <div onClick={() => setSelectedImage(gall1)}>
               <img src={galleryImg1} alt="" />
             </div>
-            <div onClick={() => setSelectedImage(galleryImg2)}>
+            <div onClick={() => setSelectedImage(gall2)}>
               <img src={galleryImg2} alt="" />
             </div>
-            <div onClick={() => setSelectedImage(galleryImg3)}>
+            <div onClick={() => setSelectedImage(gall3)}>
               <img src={galleryImg3} alt="" />
             </div>
-            <div onClick={() => setSelectedImage(galleryImg4)}>
+            <div onClick={() => setSelectedImage(gall4)}>
               <img src={galleryImg4} alt="" />
             </div>
-            <div onClick={() => setSelectedImage(galleryImg5)}>
+            <div onClick={() => setSelectedImage(gall5)}>
               <img src={galleryImg5} alt="" />
             </div>
             <div onClick={() => setSelectedImage(galleryImg6)}>
               <img src={galleryImg6} alt="" />
             </div>
-            <div onClick={() => setSelectedImage(galleryImg7)}>
+            <div onClick={() => setSelectedImage(gall7)}>
               <img src={galleryImg7} alt="" />
             </div>
-            <div onClick={() => setSelectedImage(galleryImg8)}>
+            <div onClick={() => setSelectedImage(gall8)}>
               <img src={galleryImg8} alt="" />
             </div>
           </div>
@@ -56,23 +79,23 @@ const DanceGallery = () => {
           {/* Modal to display the image */}
           {selectedImage && (
             <div
-              className=" rounded-[3rem] items-center z-50 absolute top-0 left-0  flex justify-center  w-full h-full"
+              className="rounded-[3rem] items-center z-50 absolute top-0 left-0 flex justify-center w-full h-full bg-black bg-opacity-50 overflow-hidden"
               onClick={closeModal}
             >
-              <div>
+              <div className="w-full h-full flex justify-center items-center relative">
                 <img
                   src={selectedImage}
                   alt=""
-                  className="min-w-[34vw] min-h-[34vh] object-contain"
+                  className="w-[60vw] h-[60vh] object-contain rounded-3xl"
                 />
+                {/* Close button */}
+                <button
+                  className="absolute top-24 right-52 text-white text-2xl  bg-opacity-50"
+                  onClick={closeModal}
+                >
+                  &#10005; {/* Close icon (X) */}
+                </button>
               </div>
-              {/* Close button */}
-              <button
-                className="absolute 2xl:top-4 2xl:right-[22.5rem] xl:top-2 xl:right-[15rem] text-white text-2xl  rounded-full p-2"
-                onClick={closeModal}
-              >
-                &#10005; {/* Close icon (X) */}
-              </button>
             </div>
           )}
         </div>

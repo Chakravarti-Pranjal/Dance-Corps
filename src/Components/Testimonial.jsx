@@ -3,9 +3,12 @@ import "react-responsive-carousel/lib/styles/carousel.min.css";
 import { Carousel } from "react-responsive-carousel";
 
 import TestimonialCard from "./TestimonialCard";
-import testimonial1 from "../../public/assets/imgs/testimonial1.png";
-import testimonial2 from "../../public/assets/imgs/testimonial2.png";
-import testimonial3 from "../../public/assets/imgs/testimonial3.png";
+const testimonial1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/testimonial1.png";
+const testimonial2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/testimonial2.png";
+const testimonial3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/testimonial1.png";
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 
 const Testimonial = () => {

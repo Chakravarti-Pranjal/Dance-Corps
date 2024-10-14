@@ -1,5 +1,6 @@
 import React from "react";
-import about from "../../../public/assets/imgs/compAbout.svg";
+const about =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/compAbout.svg";
 
 const CompAbout = () => {
   return (

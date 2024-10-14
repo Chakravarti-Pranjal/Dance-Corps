@@ -1,10 +1,14 @@
 import React from "react";
 import DanceTeamCard from "./DanceTeamCard";
 
-import danceTeam1 from "../../../public/assets/imgs/DanceTeam1.svg";
-import danceTeam2 from "../../../public/assets/imgs/DanceTeam2.svg";
-import danceTeam3 from "../../../public/assets/imgs/DanceTeam3.svg";
-import danceTeam4 from "../../../public/assets/imgs/DanceTeam4.svg";
+const danceTeam1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/DanceTeam1.svg";
+const danceTeam2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/DanceTeam2.svg";
+const danceTeam3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/DanceTeam3.svg";
+const danceTeam4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/DanceTeam4.svg";
 
 const DanceTeam = () => {
   return (

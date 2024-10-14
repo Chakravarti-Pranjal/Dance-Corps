@@ -2,14 +2,15 @@ import React, { useEffect } from "react";
 import ContactUs from "../Components/ContactUs";
 import Landing from "../Components/Reusable/Landing";
 
-import hero from "../../public/assets/imgs/recreHero.svg";
-import RecreationalDance from "../Components/RecreationalDance";
 import Faq from "../Components/Reusable/Faq.jsx";
 import AboutRecDance from "../Components/Recreational/AboutRecDance.jsx";
 import ChooseRec from "../Components/Recreational/ChooseRec.jsx";
 import ExpectRec from "../Components/Recreational/ExpectRec.jsx";
 import ContactForm from "../Components/ContactForm.jsx";
 import DanceStyle from "../Components/Recreational/DanceStyle.jsx";
+
+const hero =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/recreHero.svg";
 
 const RecreationalDancePage = () => {
   useEffect(() => {

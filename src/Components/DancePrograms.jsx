@@ -7,12 +7,19 @@ import "swiper/css/pagination";
 import { Pagination, Autoplay } from "swiper/modules";
 
 import SlideCard from "../SlideCard";
-import pg1 from "../../public/assets/imgs/pg1.svg";
-import pg2 from "../../public/assets/imgs/pg2.svg";
-import pg3 from "../../public/assets/imgs/pg3.svg";
-import pg4 from "../../public/assets/imgs/pg4.svg";
-import pg5 from "../../public/assets/imgs/pg5.svg";
-import pg6 from "../../public/assets/imgs/pg6.svg";
+
+const pg1 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg1.svg";
+const pg2 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg2.svg";
+const pg3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg3.svg";
+const pg4 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg4.svg";
+const pg5 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg5.svg";
+const pg6 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg6.svg";
 
 const DancePrograms = () => {
   return (

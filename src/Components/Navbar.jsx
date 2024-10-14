@@ -1,8 +1,10 @@
 import React, { useState, useEffect, useRef } from "react";
-import logo from "../../public/assets/imgs/logo.svg";
 import { Link } from "react-scroll";
 import { CgMenuRound } from "react-icons/cg";
 import { NavLink } from "react-router-dom";
+
+const logo =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/logo.svg";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
