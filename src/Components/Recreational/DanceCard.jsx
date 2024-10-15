@@ -1,7 +1,21 @@
-import React from "react";
+import {useState} from "react";
 import { FaStar } from "react-icons/fa";
+import BookDanceClass from "../Reusable/BookDanceClass";
 
 const DanceCard = ({ img, title, subtitle }) => {
+  const [bookDanceClassOpen, setBookClassOpen] = useState(false);
+
+ // handling the book class button 
+ const handleBookClass =() =>{
+  setBookClassOpen(true);
+ };
+
+  // Handling the book class pop 
+  const handleBookDanceClassPop = () =>{
+    setBookClassOpen(false);
+  };
+
+ 
   return (
     <div className="border border-[#FFD233] rounded-3xl overflow-hidden  max-w-sm mx-auto">
       {/* Image container */}
@@ -27,10 +41,11 @@ const DanceCard = ({ img, title, subtitle }) => {
         <p className="text-sm text-gray-600 mb-4">{subtitle}</p>
 
         {/* Button */}
-        <button className="bg-[#FFC700] text-white py-2 px-6 rounded-full ">
+        <button className="bg-[#FFC700] text-white py-2 px-6 rounded-full" onClick={handleBookClass}>
           Book Class
         </button>
       </div>
+      {bookDanceClassOpen && <BookDanceClass onClose={handleBookDanceClassPop} img={img}/> }
     </div>
   );
 };

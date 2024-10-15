@@ -17,46 +17,46 @@ const Team = () => {
       className="w-full text-center pb-32 overflow-x-hidden bg-[#F9F9F9] "
       id="team"
     >
-      <div className="grid grid-flow-row md:grid-flow-col items-center justify-center lg:mt-32 mx-auto   w-full lg:w-[1250px] 2xl:w-[1400px]  text-left md:px-5  md:mt-20 md:flex-row">
-        <div className="relative group  md:order-1 order-2 p-10 md:mx-5">
-          <img
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:items-center lg:justify-center lg:mt-32 mx-auto w-full lg:w-[1250px] 2xl:w-[1400px]  text-left md:px-5  md:mt-20 md:flex-row">
+        <div className="relative group md:top-0 md:order-1 order-2 lg:p-10 md:p-4 p-10 md:mx-5 md:w-full ">
+          <img 
             src={team1}
             alt="recreation image"
-            className="w-full h-full transition-opacity duration-700 ease-in-out group-hover:opacity-0"
+            className="w-full h-auto transition-opacity duration-700 ease-in-out group-hover:opacity-0 md:w-[25rem]"
           />
           <img
             src={team2}
             alt="recreation image 2"
-            className="absolute top-0 left-0 w-full h-full rounded-3xl transition-opacity duration-700 ease-in-out opacity-0 group-hover:opacity-100"
+            className=" absolute top-0 left-0 w-full h-auto   rounded-3xl transition-opacity duration-700 ease-in-out opacity-0 group-hover:opacity-100 md:w-[25rem] "
           />
         </div>
 
-        <div className="flex flex-col items-center justify-center   md:mx-12 text-left md:px-5 md:gap-5 md:mt-20 md:flex-row md:order-2 order-1 mx-8 mt-24">
+        <div className="flex flex-col  lg:items-center justify-center mx-10  lg:mx-12 text-left lg:px-5 md:gap-5 md:mt-20 md:flex-row md:order-2 order-1  mt-24">
           <div className=" relative bottom-11">
             <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-10 md:mb-5 text-3xl mb-5 ">
               Competitive Team
             </h2>
-            <p className="lg:leading-7 md:text-lg mb-8 text-justify">
+            <p className="lg:leading-7 md:text-lg mb-8 md:text-start text-justify">
               Our competitive program offers intensive training that challenges{" "}
-              <br className="hidden md:block" />
+              <br className="hidden lg:block" />
               dancers across various disciplines. Known for our exceptional{" "}
-              <br className="hidden md:block" />
+              <br className="hidden lg:block "/>
               technique and choreography, The Dance Corps has earned a strong{" "}
-              <br className="hidden md:block" />
+              <br className="hidden lg:block"/>
               reputation. Our positive and supportive team culture shines
-              through in <br className="hidden md:block" />
+              through in <br className="hidden lg:block" />
               the outstanding results our dancers achieve at competitions. We{" "}
               <br className="hidden md:block" />
               compete in a range of styles, including ballet, jazz, lyrical,
-              tap, <br className="hidden md:block" />
+              tap, <br className="hidden lg:block" />
               contemporary, acrobatics, and pointe.
             </p>
 
             <p className="my-8 md:text-lg lg:leading-7">
               The Dance Corps provides both full-time{" "}
-              <br className="hidden md:block" />
+              <br className="hidden lg:block" />
               and part-time competitive programs tailored to meet the needs of
-              aspiring <br className="hidden md:block" />
+              aspiring <br className="hidden lg:block" />
               dancers.
             </p>
 
