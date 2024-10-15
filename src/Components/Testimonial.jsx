@@ -6,9 +6,9 @@ import TestimonialCard from "./TestimonialCard";
 const testimonial1 =
   "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/testimonial1.png";
 const testimonial2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/testimonial2.png";
-const testimonial3 =
   "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/testimonial1.png";
+const testimonial3 =
+  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/testimonial2.png";
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 
 const Testimonial = () => {

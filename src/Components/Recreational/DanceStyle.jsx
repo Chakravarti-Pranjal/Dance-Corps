@@ -29,7 +29,7 @@ const DanceStyle = () => {
           Something for Everyone!
         </p>
 
-        <div className="grid lg:grid-cols-4 md:grid-cols-3 gap-8  mt-28">
+        <div className="grid  xl:grid-cols-4 lg:grid-cols-3 md:grid-cols-2 gap-8  mt-28 mx-10">
           <DanceCard
             img={class1}
             title="Ballet"

@@ -134,6 +134,11 @@ const ContactForm = () => {
                 <option value="ballet">Ballet</option>
                 <option value="jazz">Jazz</option>
                 <option value="latin">Latin</option>
+                <option value="Acrobatics">Acrobatics</option>
+                <option value="Pre-Dance/Kinder Dance">
+                  Pre-Dance/Kinder Dance
+                </option>
+                <option value="Lyrical">Lyrical</option>
               </select>
             </div>
 

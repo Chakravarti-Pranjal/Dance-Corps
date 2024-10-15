@@ -90,7 +90,7 @@ const DanceGallery = () => {
                 />
                 {/* Close button */}
                 <button
-                  className="absolute top-24 right-52 text-white text-2xl  bg-opacity-50"
+                  className="absolute top-4 right-10 text-white text-2xl  bg-opacity-50"
                   onClick={closeModal}
                 >
                   &#10005; {/* Close icon (X) */}
