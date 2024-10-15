@@ -19,29 +19,29 @@ const RecreationalDance = () => {
       name="recreational"
       id="recreational"
     >
-      <div className="flex flex-col items-center  justify-center  lg:mt-32 w-full   2xl:w-[1400px] lg:w-[1250px] mx-auto text-left md:px-5 md:mt-20 md:flex-row">
+      <div className="flex flex-col md:top-0 lg:items-center  lg:justify-center   lg:mt-32 w-full   2xl:w-[1400px] lg:w-[1250px] mx-auto text-left md:px-10 md:mt-20 md:flex-row">
         <div className="md:w-1/2 md:mx-0  mx-8">
           <h2 className="lg:text-5xl md:text-3xl text-[2.2rem] mb-4 font-bold lg:mb-6 md:mb-5">
             Recreational Dance Programs
           </h2>
           <p className="lg:leading-7 md:text-lg md:mt-12">
             Our recreational dance program introduces students to the <br />
-            fundamentals and terminology of various dance styles. Classes <br />
+            fundamentals and terminology of various dance styles. Classes <br className="hidden lg:block"/>
             are organized by age and prior experience, ensuring a suitable{" "}
-            <br />
-            learning environment for everyone. Each program follows a <br />
+            <br className="hidden lg:block"/>
+            learning environment for everyone. Each program follows a <br className="hidden lg:block"/>
             structured syllabus to maintain a high standard of instruction.
           </p>
           <p className="my-6 md:text-lg lg:leading-7">
-            Students also have the exciting opportunity to showcase their <br />
+            Students also have the exciting opportunity to showcase their <br className="hidden lg:block"/>
             progress in a year-end performance, held in June at the Living{" "}
-            <br />
+            <br className="hidden lg:block"/>
             Arts Centre in Mississauga.
           </p>
-          <p className="mt-5 md:text-lg lg:leading-7">
-            Our recreational program introduces students to popular dance <br />
+          <p className="mt-5 md:text-lg lg:leading-7 ">
+            Our recreational program introduces students to popular dance <br className="hidden lg:block"/>
             styles, including jazz, hip hop, ballet, tap, acrobatics, and
-            lyrical. <br />
+            lyrical. <br className="hidden lg:block"/>
             It’s a fantastic way to stay active and have fun!
           </p>
           {/* <div>
@@ -86,7 +86,7 @@ const RecreationalDance = () => {
             </button>
           </NavLink>
         </div>
-        <div className="relative  group mx-9 md:mx-0 ">
+        <div className="relative  group mx-9 md:mx-0 md:w-[25rem] ">
           <img
             src={recreate}
             alt="recreatation image "

@@ -40,7 +40,7 @@ const ContactForm = () => {
 
   return (
     <div className="w-full bg-[#F9F9F9] py-32" id="Contact">
-      <div className=" mx-auto flex gap-10 lg:w-[1100px]  md:flex-row flex-col w-full items-center">
+      <div className=" mx-auto flex gap-10 lg:w-[1100px] md:flex-row flex-col w-full items-center">
         <div className=" mx-auto">
           <h2 className="text-4xl font-semibold mb-3">Get in touch</h2>
           <p className="text-[#667085]">

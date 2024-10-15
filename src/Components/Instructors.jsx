@@ -45,12 +45,12 @@ const Instructors = () => {
   };
 
   return (
-    <div className="w-full md:py-28 pb- text-center md:pb-52 py-20 relative">
+    <div className=" md:py-28 pb- text-center md:pb-52 py-20 relative">
       <h1 className="md:text-6xl font-bold text-[2.2rem]">
         Meet Our Talented <p className="md:mt-2 -mt-2">Instructors</p>
       </h1>
       <div
-        className="flex  justify-around cursor-pointer  md:overflow-x-hidden overflow-x-scroll custom-scrollbar  w-full h-full lg:w-[1350px] md:gap-0 mx-auto py-10 px-10 gap-10"
+        className="flex  lg:justify-between cursor-pointer md:overflow-x-hidden overflow-x-scroll custom-scrollbar h-full w-full lg:w-[1350px] md:gap-5 mx-auto py-10 px-5 lg:px-10 gap-10 "
         onClick={() => setSelectedCard(true)}
       >
         {tutors.map((item, index) => (
