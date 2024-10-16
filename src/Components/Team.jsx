@@ -31,7 +31,7 @@ const Team = () => {
       />
     </div>
 
-    <div className="lg:w-[40rem] relative lg:-left-10 w-full order-1">
+    <div className="lg:w-[40rem] relative lg:-left-10 w-full md:order-2 order-1">
       <h2 className="lg:text-5xl md:text-3xl font-bold lg:mb-10 md:mb-5 text-4xl mb-5 mt-10">
         Competitive Team
       </h2>

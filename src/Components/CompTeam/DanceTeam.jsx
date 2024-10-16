@@ -13,11 +13,11 @@ const danceTeam4 =
 const DanceTeam = () => {
   return (
     <div className="w-full md:py-28">
-      <div className="md:w-[80%] mx-auto text-center ">
+      <div className=" lg:w-full md:w-[80%] mx-auto text-center ">
         <h1 className="lg:text-6xl md:text-3xl text-[1.8rem] font-bold ">
           Meet Our Competitive <br /> Dance Team
         </h1>
-        <div className="flex justify-around cursor-pointer md:overflow-x-hidden overflow-x-scroll custom-scrollbar w-full h-full gap-10 mx-auto py-10 px-4 md:px-10  lg:w-[1360px]">
+        <div className="flex justify-around cursor-pointer md:overflow-x-hidden overflow-x-scroll custom-scrollbar w-full h-full gap-10 mx-auto py-10 px-4 md:px-10 pt-24 lg:w-[1360px] ">
 
           <DanceTeamCard
             img={danceTeam1}
