@@ -19,8 +19,8 @@ const RecreationalDance = () => {
       name="recreational"
       id="recreational"
     >
-      <div className="flex flex-col md:top-0 lg:items-center  lg:justify-center   lg:mt-32 w-full   2xl:w-[1400px] lg:w-[1250px] mx-auto text-left md:px-10 md:mt-20 md:flex-row">
-        <div className="md:w-1/2 md:mx-0  mx-8">
+      <div className="flex flex-col md:top-0 lg:items-center  lg:justify-center   lg:mt-32 w-full   2xl:w-[1400px] lg:w-[1200px] mx-auto text-left md:px-10 md:mt-20 md:flex-row">
+        <div className=" md:mx-0  mx-8">
           <h2 className="lg:text-5xl md:text-3xl text-[2.2rem] mb-4 font-bold lg:mb-6 md:mb-5">
             Recreational Dance Programs
           </h2>

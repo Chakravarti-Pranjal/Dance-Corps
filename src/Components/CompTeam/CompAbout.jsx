@@ -5,14 +5,14 @@ const about =
 const CompAbout = () => {
   return (
     <div
-      className="w-full text-center pb-20  overflow-x-hidden bg-[#F9F9F9] "
+      className="w-full text-center pb-20  overflow-x-hidden bg-[#F9F9F9] py-10"
       name="recreational"
       id="recreational"
     >
       <div className="flex flex-col items-center md:gap-16  justify-center   w-full   2xl:w-[1400px] lg:w-[1250px] mx-auto text-left md:px-5 md:mt-20 md:flex-row">
         <div className=" md:mx-0  mx-10 ">
-          <h2 className="lg:text-5xl md:text-3xl text-[2.2rem] mb-4 font-bold lg:mb-6 md:mb-5 ">
-            What Is Competitive <br /> Dance
+          <h2 className="lg:text-5xl md:text-3xl text-[2rem] mb-4 font-bold lg:mb-6 md:mb-5 ">
+            What Is Competitive <br className="hidden md:block" /> Dance
           </h2>
           <p className="lg:leading-7 md:text-lg md:mt-12">
             Competitive Dance is a performance-based dance style where{" "}

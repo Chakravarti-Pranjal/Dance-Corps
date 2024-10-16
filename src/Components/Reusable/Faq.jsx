@@ -49,11 +49,11 @@ const Faq = () => {
                       {item.question}
                     </span>
 
-                    <span className="ml-2   text-gray-400 p-1 rounded-full bg-[#117EAE0D] hover:text-[#117faeec] ">
+                    <span className="ml-2   text-gray-400 p-1 rounded-full bg-[#FFD2331A]  ">
                       {openIndex === index ? (
-                        <FaChevronUp className=" bg-[#FFD2331A] md:p-2 md:w-10 md:h-10 " />
+                        <FaChevronUp className="  md:p-2 md:w-10 md:h-10 " />
                       ) : (
-                        <FaChevronDown className=" bg-[#FFD2331A] md:p-2 md:w-10 md:h-10 " />
+                        <FaChevronDown className="  md:p-2 md:w-10 md:h-10 " />
                       )}
                     </span>
                   </div>

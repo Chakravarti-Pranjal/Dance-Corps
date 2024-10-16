@@ -9,7 +9,7 @@ const DanceTeamCard = ({ img, title, subtitle }) => {
       <div>
         <h2 className="text-xl font-bold">{title}</h2>
         <h2 className="mt-1 mb-7 text-xl font-bold">{subtitle}</h2>
-        <button className="rounded-full mx-auto cursor-pointer text-[#FFD233]  border border-[#FFD233] block  px-6 py-2  lg:text-lg ">
+        <button className="rounded-full mx-auto cursor-pointer text-[#FFD233]  border border-[#FFD233] block  px-6 py-2  md:text-lg text-[14px]">
           Learn More
         </button>
       </div>

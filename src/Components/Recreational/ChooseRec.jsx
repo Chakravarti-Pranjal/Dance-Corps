@@ -11,9 +11,14 @@ const ChooseRec = () => {
       id="team"
     >
       <div className="grid grid-flow-row md:grid-flow-col items-center justify-center lg:mt-32 mx-auto   w-full lg:w-[1250px] 2xl:w-[1400px]  text-left md:px-5  md:mt-20 md:flex-row">
-        <div className="relative group  md:order-1 order-2 p-10 md:mx-5">
-          <img src={image} alt="recreation image" />
-        </div>
+       <div className="relative group md:order-1 order-2 p-10 md:mx-5">
+  <img 
+    src={image} 
+    alt="recreation image" 
+    className="w-full h-auto max-w-[600px] mx-auto object-cover rounded-lg"
+  />
+</div>
+
 
         <div className="flex flex-col items-center justify-center   md:mx-12 text-left md:px-5 md:gap-5 md:mt-20 md:flex-row md:order-2 order-1 mx-8 mt-24">
           <div className=" relative bottom-11">
@@ -22,7 +27,7 @@ const ChooseRec = () => {
             </h2>
 
             <div className="leading-7">
-              <div className="flex gap-5 items-center">
+              <div className="flex gap-5 md:items-center">
                 <div>
                   <img src={icon} alt="" />
                 </div>
@@ -35,7 +40,7 @@ const ChooseRec = () => {
                 </div>
               </div>
 
-              <div className="flex gap-5 items-center my-7">
+              <div className="flex gap-5 md:items-center my-7">
                 <div>
                   <img src={icon} alt="" />
                 </div>
@@ -47,7 +52,7 @@ const ChooseRec = () => {
                   of all ages.
                 </div>
               </div>
-              <div className="flex gap-5 items-center my-7">
+              <div className="flex gap-5 md:items-center my-7">
                 <div>
                   <img src={icon} alt="" />
                 </div>
@@ -59,7 +64,7 @@ const ChooseRec = () => {
                   and contemporary to find your favorite.
                 </div>
               </div>
-              <div className="flex gap-5 items-center my-7">
+              <div className="flex gap-5 md:items-center my-7">
                 <div>
                   <img src={icon} alt="" />
                 </div>
@@ -72,7 +77,7 @@ const ChooseRec = () => {
                 </div>
               </div>
 
-              <div className="flex gap-5 items-center my-7">
+              <div className="flex gap-5 md:items-center my-7">
                 <div>
                   <img src={icon} alt="" />
                 </div>
