@@ -2,13 +2,13 @@ import React from "react";
 import TeamCard from "./TeamCard";
 
 const cardImg1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/cardImg1.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/cardImg1.png";
 const cardImg2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/cardImg2.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/cardImg2.png";
 const cardImg3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/cardImg3.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/cardImg3.png";
 const cardImg4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/cardImg4.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/cardImg4.png";
 
 const Coaches = () => {
   return (
@@ -17,7 +17,7 @@ const Coaches = () => {
         <h1 className="text-6xllg:text-5xl md:text-3xl text-[2rem] font-bold">
           Intensive Training with <br className="" /> Expert Coaches
         </h1>
-        <div className="flex  justify-around cursor-pointer  md:overflow-x-hidden overflow-x-scroll custom-scrollbar  w-full h-full lg:w-[1360px] md:gap-0 mx-auto py-10 px-10 gap-10">
+        <div className="flex  justify-around cursor-pointer  md:overflow-x-hidden overflow-x-scroll custom-scrollbar  w-full h-full 2xl:w-[1570px] lg:w-[1360px] md:gap-0 mx-auto py-10 px-10 gap-10">
           <TeamCard
             img={cardImg1}
             title="Micro-Mini "

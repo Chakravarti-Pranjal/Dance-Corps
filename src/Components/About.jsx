@@ -2,7 +2,7 @@ import React from "react";
 import { FaCheck } from "react-icons/fa";
 
 const gridImage =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/about.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/about.png";
 
 const About = () => {
   return (

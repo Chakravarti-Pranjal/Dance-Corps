@@ -2,17 +2,17 @@ import React from "react";
 
 const Landing = ({ img, title, subTitle, btnText }) => {
   return (
-    <div className="relative w-full h-[300px] md:h-[540px] text-white text-center overflow-hidden">
+    <div className="relative w-full h-[300px] md:h-[750px]  text-white text-center overflow-hidden">
       {/* Image Section */}
       <img
         src={img}
         alt=""
-        className="w-full h-full object-cover"
+        className="w-full h-full md:object-cover object-contain"
       />
 
       {/* Overlaying Text Section */}
       <div className="absolute inset-0 bg-custom-gradient3 bg-opacity-80 flex flex-col items-center justify-center gap-4 px-4 md:px-10 py-10 md:py-20">
-        <h1 className="font-extrabold text-[1.5rem] md:text-[3.5rem] 2xl:text-7xl leading-7 md:leading-[4rem] lg:w-7/12 w-10/12 md:pt-48 pt-32">
+        <h1 className="font-extrabold text-[1.5rem] md:text-[3.5rem] 2xl:text-7xl leading-7 md:leading-[4rem] 2xl:w-6/12 lg:w-8/12 w-10/12  lg:pt-80 md:pt-48 pt-32">
           {title}
         </h1>
 

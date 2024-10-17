@@ -9,17 +9,17 @@ import { Pagination, Autoplay } from "swiper/modules";
 import SlideCard from "../SlideCard";
 
 const pg1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg1.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/pg1.png";
 const pg2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg2.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/pg2.png";
 const pg3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg3.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/pg3.png";
 const pg4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg4.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/pg4.png";
 const pg5 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg5.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/pg5.png";
 const pg6 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/pg6.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/pg6.png";
 
 const DancePrograms = () => {
   return (

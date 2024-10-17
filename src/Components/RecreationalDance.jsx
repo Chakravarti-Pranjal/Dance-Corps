@@ -1,15 +1,15 @@
 import React from "react";
 
 const recreate =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/recreate1.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/recreate1.png";
 const recreate2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/recreate2.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/recreate2.png";
 const icon1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/icon1.png";
 const icon2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon2.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/icon2.png";
 const icon3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/icon3.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/icon3.png";
 import { NavLink } from "react-router-dom";
 
 const RecreationalDance = () => {
@@ -19,29 +19,33 @@ const RecreationalDance = () => {
       name="recreational"
       id="recreational"
     >
-      <div className="flex flex-col md:top-0 lg:items-center  lg:justify-center   lg:mt-32 w-full   2xl:w-[1400px] lg:w-[1200px] mx-auto text-left md:px-10 md:mt-20 md:flex-row">
-        <div className=" md:mx-0  mx-8">
+      <div className="flex flex-col md:top-0 gap-20 lg:items-center  lg:justify-center   lg:mt-32 w-full   2xl:w-[1400px] lg:w-[1200px] mx-auto text-left md:px-10 md:mt-20 md:flex-row">
+        <div className=" md:mx-0  mx-8 ">
           <h2 className="lg:text-5xl md:text-3xl text-[2.2rem] mb-4 font-bold lg:mb-6 md:mb-5">
-            Recreational Dance Programs
+            Recreational Dance <br className="hidden md:block" /> Programs
           </h2>
           <p className="lg:leading-7 md:text-lg md:mt-12">
             Our recreational dance program introduces students to the <br />
-            fundamentals and terminology of various dance styles. Classes <br className="hidden lg:block"/>
+            fundamentals and terminology of various dance styles. Classes{" "}
+            <br className="hidden lg:block" />
             are organized by age and prior experience, ensuring a suitable{" "}
-            <br className="hidden lg:block"/>
-            learning environment for everyone. Each program follows a <br className="hidden lg:block"/>
+            <br className="hidden lg:block" />
+            learning environment for everyone. Each program follows a{" "}
+            <br className="hidden lg:block" />
             structured syllabus to maintain a high standard of instruction.
           </p>
           <p className="my-6 md:text-lg lg:leading-7">
-            Students also have the exciting opportunity to showcase their <br className="hidden lg:block"/>
+            Students also have the exciting opportunity to showcase their{" "}
+            <br className="hidden lg:block" />
             progress in a year-end performance, held in June at the Living{" "}
-            <br className="hidden lg:block"/>
+            <br className="hidden lg:block" />
             Arts Centre in Mississauga.
           </p>
           <p className="mt-5 md:text-lg lg:leading-7 ">
-            Our recreational program introduces students to popular dance <br className="hidden lg:block"/>
+            Our recreational program introduces students to popular dance{" "}
+            <br className="hidden lg:block" />
             styles, including jazz, hip hop, ballet, tap, acrobatics, and
-            lyrical. <br className="hidden lg:block"/>
+            lyrical. <br className="hidden lg:block" />
             It’s a fantastic way to stay active and have fun!
           </p>
           {/* <div>

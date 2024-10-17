@@ -6,7 +6,7 @@ import Testimonial from "../Components/Testimonial";
 import CompAbout from "../Components/CompTeam/CompAbout";
 
 const hero =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/comp.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/comp.png";
 import Benefits from "../Components/CompTeam/Benefits";
 import Coaches from "../Components/CompTeam/Coaches";
 import DanceTeam from "../Components/CompTeam/DanceTeam";

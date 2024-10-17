@@ -2,13 +2,13 @@ import React, { useState } from "react";
 import { GoArrowUpRight } from "react-icons/go";
 
 const instructor1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/instructor1.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/instructor1.png";
 const instructor2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/instructor2.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/instructor2.png";
 const instructor3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/instructor3.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/instructor3.png";
 const instructor4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/instructor4.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/instructor4.png";
 
 const tutors = [
   {

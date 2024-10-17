@@ -5,7 +5,7 @@ import axios from "axios";
 import toast, { Toaster } from "react-hot-toast";
 
 const contactIcon =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/contact.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/contact.png";
 
 const ContactForm = () => {
   const {
@@ -40,7 +40,7 @@ const ContactForm = () => {
 
   return (
     <div className="w-full bg-[#F9F9F9] py-32 " id="Contact">
-      <div className=" lg:mx-auto flex gap-10 lg:w-[1100px] md:flex-row flex-col w-full items-center mx-5">
+      <div className=" lg:mx-auto flex gap-10 lg:w-[1100px] md:flex-row flex-col w-full items-center  px-3">
         <div className=" mx-auto">
           <h2 className="text-4xl font-semibold mb-3">Get in touch</h2>
           <p className="text-[#667085]">

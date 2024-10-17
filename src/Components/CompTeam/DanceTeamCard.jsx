@@ -2,7 +2,7 @@ import React from "react";
 
 const DanceTeamCard = ({ img, title, subtitle }) => {
   return (
-    <div className=" text-center flex flex-col items-center gap-8">
+    <div className=" text-center flex flex-col items-center gap-8  w-1/4">
       <div>
         <img src={img} alt="" />
       </div>

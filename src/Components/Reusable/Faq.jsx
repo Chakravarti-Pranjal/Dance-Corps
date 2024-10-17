@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { FaChevronDown, FaChevronUp } from "react-icons/fa"; // Import icons for dropdown
 const icon =
-  "https://storageaccountzampl852f.blob.core.windows.net/thedancestudio/assets/imgs/faq.svg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/faq.png";
 import { faqs } from "./Faq";
 const Faq = () => {
   const [openIndex, setOpenIndex] = useState(null);
