@@ -2,13 +2,13 @@ import React, { useState } from "react";
 import { GoArrowUpRight } from "react-icons/go";
 
 const instructor1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/instructor1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/instructor1.png";
 const instructor2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/instructor2.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/instructor2.png";
 const instructor3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/instructor3.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/instructor3.png";
 const instructor4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/instructor4.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/instructor4.png";
 
 const tutors = [
   {
@@ -39,6 +39,7 @@ const tutors = [
 
 const Instructors = () => {
   const [selectedCard, setSelectedCard] = useState(null);
+  const [image, setImage] = useState(null);
 
   const closeModal = () => {
     setSelectedCard(null);
@@ -59,7 +60,7 @@ const Instructors = () => {
             className="flex-shrink-0  w-[20rem] sm:w-[23.5rem] lg:w-[18rem] xl:w-[18.5rem] mx-auto relative group transform transition-all duration-700 ease-in-out hover:scale-105"
           >
             {/* Image container */}
-            <div className="w-full h-full">
+            <div className="w-full h-full" onClick={() => setImage(item.img)}>
               {" "}
               {/* Adjust the height here if needed */}
               <img
@@ -94,9 +95,9 @@ const Instructors = () => {
             <div className=" bg-[#FFD53C] py-[4vh] rounded-tr-[2.5rem] rounded-tl-[2.5rem] flex items-center justify-center">
               <div className="border-8 border-[#FFE37F] rounded-full ">
                 <img
-                  src={instructor1}
+                  src={image}
                   alt=""
-                  className="rounded-full w-32 h-32 object-cover"
+                  className="rounded-full w-32 h-32 object-fit"
                 />
               </div>
             </div>

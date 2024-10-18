@@ -2,13 +2,13 @@ import React from "react";
 import TeamCard from "./TeamCard";
 
 const cardImg1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/cardImg1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/cardImg1.png";
 const cardImg2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/cardImg2.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/cardImg2.png";
 const cardImg3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/cardImg3.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/cardImg3.png";
 const cardImg4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/cardImg4.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/cardImg4.png";
 
 const Coaches = () => {
   return (

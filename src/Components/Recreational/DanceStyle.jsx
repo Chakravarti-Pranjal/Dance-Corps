@@ -2,21 +2,21 @@ import React from "react";
 import DanceCard from "./DanceCard";
 
 const class1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/class1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/class1.png";
 const class2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/class2.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/class2.png";
 const class3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/class3.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/class3.png";
 const class4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/class4.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/class4.png";
 const class5 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/class5.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/class5.png";
 const class6 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/class6.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/class6.png";
 const class7 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/class7.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/class7.png";
 const class8 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/class8.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/class8.png";
 
 const DanceStyle = () => {
   return (

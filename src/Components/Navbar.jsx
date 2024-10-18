@@ -36,7 +36,14 @@ const Navbar = () => {
 
         {/* Desktop Links */}
         <div className="cursor-pointer lg:gap-7 lg:text-base md:text-[13px] md:gap-3 hidden md:flex ">
-          <NavLink to="/" className="flex flex-col hover:text-[#FFD233]">
+          <NavLink
+            to="/"
+            className={({ isActive }) =>
+              `flex flex-col hover:text-[#FFD233] ${
+                isActive ? "border-b-2 border-[#FFD233] text-[#FFD233]" : ""
+              }`
+            }
+          >
             Home
           </NavLink>
           <Link

@@ -1,14 +1,14 @@
 import React from "react";
 const team1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/team1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/team1.png";
 const team2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/team2.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/team2.png";
 const icon1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/icon1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/icon1.png";
 const icon4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/icon4.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/icon4.png";
 const icon5 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/icon5.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/icon5.png";
 import { NavLink } from "react-router-dom";
 
 const Team = () => {

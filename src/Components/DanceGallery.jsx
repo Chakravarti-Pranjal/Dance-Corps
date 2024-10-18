@@ -1,35 +1,35 @@
 import React, { useState } from "react";
 const galleryImg1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall1.png";
 const galleryImg2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall2.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall2.png";
 const galleryImg3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall3.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall3.png";
 const galleryImg4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall4.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall4.png";
 const galleryImg5 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall5.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall5.png";
 const galleryImg6 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall6.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall6.png";
 const galleryImg7 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall7.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall7.png";
 const galleryImg8 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall8.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall8.png";
 
 const gall1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall11.jpg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall11.png";
 const gall2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall12.jpg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall12.png";
 const gall3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall13.jpg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall13.png";
 const gall4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall14.jpg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall14.png";
 const gall5 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall15.jpg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall15.png";
 const gall7 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall17.jpg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall17.png";
 const gall8 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gall18.jpg";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gall18.png";
 
 const DanceGallery = () => {
   const [selectedImage, setSelectedImage] = useState(null);

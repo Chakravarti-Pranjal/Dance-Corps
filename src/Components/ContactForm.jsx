@@ -5,7 +5,7 @@ import axios from "axios";
 import toast, { Toaster } from "react-hot-toast";
 
 const contactIcon =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/contact.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/contact.png";
 
 const ContactForm = () => {
   const {

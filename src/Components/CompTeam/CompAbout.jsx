@@ -1,6 +1,6 @@
 import React from "react";
 const about =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/compAbout.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/compAbout.png";
 
 const CompAbout = () => {
   return (

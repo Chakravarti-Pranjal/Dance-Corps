@@ -1,24 +1,24 @@
 import React, { useState } from "react";
 
 const iphone =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/iphone.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/iphone.png";
 
 const insta1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/insta1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/insta1.png";
 const insta2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/insta2.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/insta2.png";
 const insta3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/insta3.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/insta3.png";
 const gradient =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/gradient.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/gradient.png";
 const video1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/videos/insta1.mp4";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/videos/insta1.mp4";
 const video2 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/videos/insta2.mp4";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/videos/insta2.mp4";
 const video3 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/videos/insta3.mp4";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/videos/insta3.mp4";
 const video4 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/videos/insta4.mp4";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/videos/insta4.mp4";
 
 import { PiInstagramLogoBold } from "react-icons/pi";
 import { NavLink } from "react-router-dom";
@@ -37,7 +37,7 @@ const InstagramSection = () => {
           performances.
         </p>
 
-        <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% py-20 px-12  2xl:w-9/12 md:mt-20 -mt-10 rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain lg:overflow-x-hidden overflow-x-scroll ">
+        <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% py-20 px-12  2xl:w-[70.9%] md:mt-20 -mt-10 rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain lg:overflow-x-hidden overflow-x-scroll ">
           {/* first reel */}
           <Iphone video={video1} instaImg={insta1} />
 

@@ -18,7 +18,7 @@ const SlideCard = ({ img, title, subtitle, tag }) => {
         </div>
         <div className="absolute bottom-11 left-10">
           <p className="text-2xl text-[#FFD233]">{title}</p>
-          <p className="mt-2 text-white 2xl:text-base text-[12px] font-extralight 2xl:w-full md:w-64 w-72">
+          <p className="mt-2 text-white 2xl:text-base text-[12px] font-extralight 2xl:w-[95%] md:w-64 w-72">
             {subtitle}
           </p>
         </div>

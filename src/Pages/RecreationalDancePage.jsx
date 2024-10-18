@@ -10,7 +10,7 @@ import ContactForm from "../Components/ContactForm.jsx";
 import DanceStyle from "../Components/Recreational/DanceStyle.jsx";
 
 const hero =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/recreHero.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/recreHero.png";
 
 const RecreationalDancePage = () => {
   useEffect(() => {

@@ -1,11 +1,11 @@
 import React from "react";
 
 const phone =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/phone.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/phone.png";
 const email =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/mail.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/mail.png";
 const location =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/location.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/location.png";
 
 const ContactUs = () => {
   return (

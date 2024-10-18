@@ -7,7 +7,7 @@ const Landing = ({ img, title, subTitle, btnText }) => {
       <img
         src={img}
         alt=""
-        className="w-full h-full md:object-cover object-contain"
+        className="w-full h-full  md:object-contain object-cover"
       />
 
       {/* Overlaying Text Section */}

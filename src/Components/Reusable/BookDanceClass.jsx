@@ -36,7 +36,7 @@ const BookDanceClass = ({ onClose, img }) => {
       onClick={handleOutsideClick}
     >
       <div
-        className="w-10/12 lg:w-[45%] mx-auto bg-white h-screen overflow-y-scroll no-scrollbar rounded-3xl my-18 shadow"
+        className="w-10/12 lg:w-[35%] mx-auto bg-white h-screen overflow-y-scroll no-scrollbar rounded-3xl my-18 shadow"
         ref={popupRef}
       >
         <div className="w-full md:h-[19.625rem] overflow-hidden">

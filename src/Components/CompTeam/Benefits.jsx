@@ -1,9 +1,9 @@
 import React from "react";
 
 const team1 =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/team1.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/team1.png";
 const check =
-  "https://storageaccountzampl852f.blob.core.windows.net/thadancestudio2/assets/imgs/check.png";
+  "https://storageaccountzampl852f.blob.core.windows.net/thedance/assets/imgs/check.png";
 
 const Benefits = () => {
   return (
