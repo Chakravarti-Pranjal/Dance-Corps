@@ -39,7 +39,7 @@ const DanceGallery = () => {
   };
 
   return (
-    <div className="w-full pb-40 pt-10" id="gallery">
+    <div className="w-full pb-40 " id="gallery">
       <div className="text-center">
         <h1 className="md:text-6xl font-bold mb text-5xl">Dance Gallery</h1>
         <p className="italic mt-5 md:text-base md:px-0 text-sm px-12">

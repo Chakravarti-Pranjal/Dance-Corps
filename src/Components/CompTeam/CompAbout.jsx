@@ -5,13 +5,13 @@ const about =
 const CompAbout = () => {
   return (
     <div
-      className="w-full text-center pb-20  overflow-x-hidden bg-[#F9F9F9] py-10"
+      className="w-full text-center pb-20  overflow-x-hidden bg-[#F9F9F9] "
       name="recreational"
       id="recreational"
     >
       <div className="flex flex-col items-center md:gap-16  justify-center   w-full   2xl:w-[1400px] lg:w-[1250px] mx-auto text-left md:px-5 md:mt-20 md:flex-row">
         <div className=" md:mx-0  mx-10 ">
-          <h2 className="lg:text-5xl md:text-3xl text-[2rem] mb-4 font-bold lg:mb-6 md:mb-5 ">
+          <h2 className="lg:text-5xl md:text-3xl text-[1.9rem] mb-4 font-bold lg:mb-6 md:mb-5 ">
             What Is Competitive <br className="hidden md:block" /> Dance
           </h2>
           <p className="lg:leading-7 md:text-lg md:mt-12">
@@ -40,7 +40,7 @@ const CompAbout = () => {
             on technique, stage presence,
           </p>
         </div>
-        <div className="relative  group mx-9 md:mx-0 ">
+        <div className="relative  group mx-9 md:mx-0 md:w-[30vw] w-[80vw]">
           <img src={about} alt="recreatation image " />
         </div>
       </div>

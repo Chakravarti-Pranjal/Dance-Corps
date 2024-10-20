@@ -10,8 +10,8 @@ const ChooseRec = () => {
       className="w-full text-center  overflow-x-hidden bg-[#F9F9F9] "
       id="team"
     >
-      <div className="grid grid-flow-row md:grid-flow-col items-center justify-center lg:mt-32 mx-auto   w-full lg:w-[1250px] 2xl:w-[1400px]  text-left md:px-5  md:mt-20 md:flex-row">
-        <div className="relative group md:order-1 order-2 p-10 md:mx-5">
+      <div className="grid grid-flow-row md:grid-flow-col items-center justify-center lg:mt-32 mx-auto   w-full lg:w-[1200px] 2xl:w-[1400px]  text-left md:px-5  md:mt-20 md:flex-row">
+        <div className="relative group md:order-1 order-2 lg:p-10  lg:mx-0 md:mx-5">
           <img
             src={image}
             alt="recreation image"

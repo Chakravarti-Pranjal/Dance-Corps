@@ -10,21 +10,20 @@ const BookDanceClass = ({ onClose, img }) => {
   const [age, setAge] = useState("");
   const [program, setProgram] = useState("");
 
-  // Check if all fields are filled
-  const isFormValid =
-    parentsName && studentName && email && phone && age && program;
+  const isFormValid = parentsName && studentName && email && phone && age && program;
 
   const handleOutsideClick = (e) => {
     if (popupRef.current && !popupRef.current.contains(e.target)) {
       onClose(); // Close the popup if clicked outside
+      document.body.classList.remove("no-scroll"); // Ensure scrolling is restored
     }
   };
 
   useEffect(() => {
-    // Add 'no-scroll' class to body when the popup is open
+    // Disable body scroll when the popup opens
     document.body.classList.add("no-scroll");
 
-    // Cleanup function to remove 'no-scroll' when the component unmounts (popup closes)
+    // Cleanup: Remove no-scroll when component unmounts
     return () => {
       document.body.classList.remove("no-scroll");
     };
@@ -32,41 +31,32 @@ const BookDanceClass = ({ onClose, img }) => {
 
   return (
     <div
-      className=" w-full fixed inset-0 z-50 items-center justify-center   mt-2"
+      className="w-full fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-20"
       onClick={handleOutsideClick}
     >
       <div
-        className="w-10/12 lg:w-[35%] mx-auto bg-white h-screen overflow-y-scroll no-scrollbar rounded-3xl my-18 shadow"
+        className="w-10/12 lg:w-[40%] no-scrollbar mx-auto bg-white h-screen overflow-y-scroll rounded-3xl shadow-lg"
         ref={popupRef}
       >
-        <div className="w-full md:h-[19.625rem] overflow-hidden">
-          <img
-            className="w-full md:h-full object-cover scale-105"
-            src={img}
-            alt="Dance Image"
-          />
+        <div className="w-full md:h-[14.625rem] overflow-hidden">
+          <img className="w-full object-cover scale-105" src={img} alt="Dance Image" />
         </div>
 
-        {/* Book class form  */}
         <div className="pt-8 pb-3">
-          <h2 className="text-2xl font-bold mb-4 text-center ">
+          <h2 className="text-2xl font-bold mb-1 text-center">
             Book Your Free Dance Experience
           </h2>
-          <p className="text-center  mb-6 text-[#707070] md:px-0 px-5">
-            Book a free dance class to see if we’re a good fit{" "}
-            <br className="md:block hidden " /> before you commit.
+          <p className="text-center text-sm mb-6 text-[#707070] px-5">
+            Book a free dance class to see if we’re a good fit <br className="md:block hidden" />
+            before you commit.
           </p>
         </div>
 
-        {/* form  */}
-        <div className="w-full  items-center ">
+        <div className="w-full">
           <form>
             <div className="grid md:grid-cols-2 grid-cols-1 md:mx-12 mx-3 gap-4">
               <div className="mb-4">
-                <label
-                  className="block text-gray-700 mb-2"
-                  htmlFor="parentsName"
-                >
+                <label className="block text-gray-700 mb-2" htmlFor="parentsName">
                   Parents Name
                 </label>
                 <input
@@ -78,12 +68,8 @@ const BookDanceClass = ({ onClose, img }) => {
                   onChange={(e) => setParentsName(e.target.value)}
                 />
               </div>
-              {/* Student Name */}
               <div className="mb-4">
-                <label
-                  className="block text-gray-700 mb-2"
-                  htmlFor="studentName"
-                >
+                <label className="block text-gray-700 mb-2" htmlFor="studentName">
                   Student Name
                 </label>
                 <input
@@ -95,7 +81,6 @@ const BookDanceClass = ({ onClose, img }) => {
                   onChange={(e) => setStudentName(e.target.value)}
                 />
               </div>
-              {/* Email Field */}
               <div>
                 <label className="block text-gray-700 mb-2" htmlFor="email">
                   Email
@@ -122,8 +107,6 @@ const BookDanceClass = ({ onClose, img }) => {
                   onChange={(e) => setPhone(e.target.value)}
                 />
               </div>
-
-              {/* Select age fields */}
               <div>
                 <label className="block text-gray-700 mb-2" htmlFor="age">
                   Select Age
@@ -139,14 +122,13 @@ const BookDanceClass = ({ onClose, img }) => {
                   <option>31-40</option>
                 </select>
               </div>
-              {/* select dance program for booking fields */}
               <div>
-                <label className="block mb-2 " htmlFor="program">
+                <label className="block mb-2" htmlFor="program">
                   Select Dance Program
                 </label>
                 <select
                   id="program"
-                  className="w-full border rounded-xl p-[14px] bg-[#FAFAFA]"
+                  className="w-full border rounded-xl p-4 bg-[#FAFAFA]"
                   value={program}
                   onChange={(e) => setProgram(e.target.value)}
                 >
@@ -161,11 +143,10 @@ const BookDanceClass = ({ onClose, img }) => {
                 </select>
               </div>
             </div>
-            {/* Book Now Button */}
-            <div className=" grid grid-cols-1 mx-10 my-10">
+            <div className="grid grid-cols-1 mx-10 my-10">
               <button
                 type="submit"
-                className={`py-5 px-6 rounded-full text-center ${
+                className={`py-5 px-6 rounded-full ${
                   isFormValid
                     ? "bg-[#FFC700] text-white cursor-pointer"
                     : "bg-gray-300 text-gray-500 cursor-not-allowed"

@@ -51,7 +51,7 @@ const ExpectRec = () => {
         </div>
 
         {/* Image Section */}
-        <div className="relative group mx-6 md:mx-0  w-[80vw] md:w-[30vw]">
+        <div className="relative group mx-6 md:mx-0  w-[80vw] md:w-[25vw]">
           <img
             src={team1}
             alt="recreational image"

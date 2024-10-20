@@ -46,7 +46,7 @@ const Instructors = () => {
   };
 
   return (
-    <div className=" md:py-28 pb- text-center md:pb-52 py-20 relative">
+    <div className=" md:py-16 text-center md:pb-32 py-20 relative">
       <h1 className="md:text-6xl font-bold text-[2.2rem]">
         Meet Our Talented <p className="md:mt-2 -mt-2">Instructors</p>
       </h1>
@@ -91,8 +91,8 @@ const Instructors = () => {
           className="w-full z-50 absolute top-0 left-0 flex justify-center h-full items-center"
           onClick={closeModal}
         >
-          <div className="xl:w-[27vw] md:w-1/2 w-full mx-5 md:mx-auto shadow-lg rounded-[2.5rem]  pb-32">
-            <div className=" bg-[#FFD53C] py-[4vh] rounded-tr-[2.5rem] rounded-tl-[2.5rem] flex items-center justify-center">
+          <div className="lg:w-[45vw] w-10/12 mx-5 md:mx-auto shadow-lg rounded-[2.5rem]  md:pb-32 pb-8" >
+            <div className=" bg-[#FFD53C] md:py-[4vh] p-3 rounded-tr-[2.5rem] rounded-tl-[2.5rem] flex items-center justify-center">
               <div className="border-8 border-[#FFE37F] rounded-full ">
                 <img
                   src={image}
@@ -102,19 +102,19 @@ const Instructors = () => {
               </div>
             </div>
             <div className="bg-white rounded-br-3xl rounded-bl-3xl p-8 text-start">
-              <h2 className="text-2xl font-semibold">Ms. Aja</h2>
+              <h2 className="md:text-2xl font-semibold text-lg">Ms. Aja</h2>
               <p className="text-[#707070] mb-5">Instructor batata Program</p>
-              <p>
+              <p className="md:text-base text-[12px]">
                 Aja Sulack started dancing at five years old and continued
                 taking dance classes or performing in dance groups or choirs
                 through college. This love of dance led her to take a Jazzercise
                 class in 2006 and she was immediately hooked.
               </p>
-              <p className="my-6">
+              <p className="md:my-6 my-3 md:text-base text-[12px]">
                 As someone who didn’t like to work out, Jazzercise was perfect
                 because it didn’t feel like a workout -{" "}
               </p>
-              <p>
+              <p className="md:text-base text-[12px]">
                 {" "}
                 Looking to expand her dance fitness instructor options, she
                 became a SHiNE Dance Fitness instructor in 2024. Her main goals

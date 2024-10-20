@@ -5,7 +5,7 @@ const stars =
 
 const TestimonialCard = ({ img, name, about }) => {
   return (
-    <div className="flex flex-col text-center items-center mt-20  lg:w-1/2 mx-auto  w-full">
+    <div className="flex flex-col text-center items-center mt-8  lg:w-1/2 mx-auto  w-full">
       <div className="w-40">
         <img src={img} alt="" />
       </div>

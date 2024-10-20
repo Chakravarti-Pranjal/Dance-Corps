@@ -17,8 +17,8 @@ const Team = () => {
       className="w-full text-center pb-32 overflow-x-hidden bg-[#F9F9F9]"
       id="team"
     >
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:items-center lg:mt-32 md:mx-auto w-full lg:w-[1100px]  text-left md:px-5 md:mt-20 md:gap-0 gap-8 px-10">
-        <div className="relative group md:w-[25rem] order-2">
+      <div className="grid grid-cols-1 md:grid-cols-2 items-center lg:mt-32 md:mx-auto w-full lg:w-[1100px]  text-left md:px-5 md:mt-20 md:gap-0 gap-8 px-10">
+        <div className="relative group lg:w-[25rem] md:w-[40vw] order-2">
           <img
             src={team1}
             alt="recreatation image"

@@ -90,7 +90,7 @@ const RecreationalDance = () => {
             </button>
           </NavLink>
         </div>
-        <div className="relative  group mx-9 md:mx-0 md:w-[25rem] ">
+        <div className="relative  group mx-9 md:mx-0 lg:w-[25rem] md:w-[250vw]">
           <img
             src={recreate}
             alt="recreatation image "
