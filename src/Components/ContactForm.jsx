@@ -60,7 +60,7 @@ const ContactForm = () => {
           <Toaster position="top-right" reverseOrder={false} />
 
           <form onSubmit={handleSubmit(onSubmit)} className="w-full">
-            <div className="flex flex-col md:flex-row md:gap-3 gap-0 mt-9">
+            <div className="flex flex-col md:flex-row md:gap-2 gap-0 mt-9">
               <div className="flex flex-col w-full md:w-[48%] text-left mb-4 md:mb-0">
                 <label htmlFor="firstName" className="text-sm ml-2 mb-1">
                   First Name <sup className="text-red-500 text-sm">*</sup>

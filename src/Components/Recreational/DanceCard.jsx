@@ -19,7 +19,11 @@ const DanceCard = ({ img, title, subtitle }) => {
     <div className="border border-[#FFD233] rounded-3xl overflow-hidden  max-w-sm mx-auto">
       {/* Image container */}
       <div className="pb-2">
-        <img src={img} alt="Ballet Class" className="w-full  rounded-3xl " />
+        <img
+          src={img}
+          alt="Ballet Class"
+          className="w-full scale-105 rounded-3xl "
+        />
       </div>
 
       {/* Content container */}
@@ -37,11 +41,11 @@ const DanceCard = ({ img, title, subtitle }) => {
         </div>
 
         {/* Description */}
-        <p className="text-sm text-gray-600 mb-4">{subtitle}</p>
+        <p className="text-[13px] text-gray-600 mb-4">{subtitle}</p>
 
         {/* Button */}
         <button
-          className="bg-[#FFC700] text-white py-2 px-6 rounded-full mt-5"
+          className="bg-[#FFC700] text-white py-2 px-6 rounded-full mt-3"
           onClick={handleBookClass}
         >
           Book Class

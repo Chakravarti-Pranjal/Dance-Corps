@@ -41,14 +41,14 @@ const DanceGallery = () => {
   return (
     <div className="w-full pb-40 " id="gallery">
       <div className="text-center">
-        <h1 className="md:text-6xl font-bold mb text-5xl">Dance Gallery</h1>
+        <h1 className="md:text-6xl font-bold text-5xl">Dance Gallery</h1>
         <p className="italic mt-5 md:text-base md:px-0 text-sm px-12">
           {" "}
           Stay inspired with daily posts featuring dancers, studio events, and{" "}
           <br className="md:block hidden" /> sneak peeks of upcoming
           performances.
         </p>
-        <div className="mx-auto  xl:w-[70vw]  md:mt-20 mt-10 cursor-pointer relative">
+        <div className="mx-auto  xl:w-[60vw]  2xl:mt-20 mt-10 cursor-pointer relative">
           <div className="grid lg:grid-cols-4 md:grid-cols-3 grid-cols-2 mx-4 gap-5">
             <div onClick={() => setSelectedImage(gall1)}>
               <img src={galleryImg1} alt="" />

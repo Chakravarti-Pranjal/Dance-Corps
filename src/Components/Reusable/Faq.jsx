@@ -20,7 +20,7 @@ const Faq = () => {
 
   return (
     <>
-      <div className=" w-full text-center  mx-auto  my-20" id="faq" name="faq">
+      <div className=" w-full text-center  mx-auto  mb-20" id="faq" name="faq">
         <div className="lg:w-[1100px]  mx-auto pb-10 ">
           {/* faq question and answers */}
           <div className="bg-[#F8F8F8]  pb-20 md:rounded-[5.5rem]  shadow-slate-100 shadow-sm md:p-12 p-2 mt-2  lg:mx-auto md:mx-4 ">

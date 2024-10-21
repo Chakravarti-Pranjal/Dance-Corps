@@ -14,7 +14,7 @@ const Coaches = () => {
   return (
     <div className="w-full md:py-28  text-center py-20 relative">
       <div className="mx-auto text-center">
-        <h1 className="text-6xllg:text-5xl md:text-3xl text-[2rem] font-bold px-1">
+        <h1 className="2xl:text-6xl lg:text-5xl md:text-3xl text-[2rem] font-bold px-1">
           Intensive Training with <br className="" /> Expert Coaches
         </h1>
         <div className="flex  justify-around cursor-pointer  md:overflow-x-hidden overflow-x-scroll custom-scrollbar  w-full h-full 2xl:w-[1570px] lg:w-[1360px] md:gap-0 mx-auto py-10 px-10 gap-10">

@@ -15,16 +15,16 @@ import { NavLink } from "react-router-dom";
 const RecreationalDance = () => {
   return (
     <div
-      className="w-full text-center  pt-12  overflow-x-hidden bg-[#F9F9F9] "
+      className="w-full text-center  overflow-x-hidden bg-[#F9F9F9] "
       name="recreational"
       id="recreational"
     >
-      <div className="flex flex-col md:top-0 gap-20 lg:items-center  lg:justify-center   lg:mt-32 w-full   2xl:w-[1400px] lg:w-[1200px] mx-auto text-left md:px-10 md:mt-20 md:flex-row">
+      <div className="flex flex-col md:top-0 gap-20 lg:items-center  lg:justify-center   2xl:mt-32 lg:mt-16 w-full   2xl:w-[1400px] lg:w-[1200px] mx-auto text-left md:px-10 md:mt-20 md:flex-row">
         <div className=" md:mx-0  mx-8 ">
-          <h2 className="lg:text-5xl md:text-3xl text-[2.2rem] mb-4 font-bold lg:mb-6 md:mb-5">
+          <h2 className="2xl:text-5xl lg:text-4xl md:text-3xl text-[2.2rem] mb-4 font-bold lg:mb-6 md:mb-5">
             Recreational Dance <br className="hidden md:block" /> Programs
           </h2>
-          <p className="lg:leading-7 md:text-lg md:mt-12">
+          <p className="2xl:leading-7 2xl:mt-12 2xl:text-lg md:mt-8">
             Our recreational dance program introduces students to the <br />
             fundamentals and terminology of various dance styles. Classes{" "}
             <br className="hidden lg:block" />
@@ -34,14 +34,14 @@ const RecreationalDance = () => {
             <br className="hidden lg:block" />
             structured syllabus to maintain a high standard of instruction.
           </p>
-          <p className="my-6 md:text-lg lg:leading-7">
+          <p className="my-6 2xl:text-lg lg:leading-7">
             Students also have the exciting opportunity to showcase their{" "}
             <br className="hidden lg:block" />
             progress in a year-end performance, held in June at the Living{" "}
             <br className="hidden lg:block" />
             Arts Centre in Mississauga.
           </p>
-          <p className="mt-5 md:text-lg lg:leading-7 ">
+          <p className="mt-5 2xl:text-lg lg:leading-7 ">
             Our recreational program introduces students to popular dance{" "}
             <br className="hidden lg:block" />
             styles, including jazz, hip hop, ballet, tap, acrobatics, and
@@ -90,7 +90,7 @@ const RecreationalDance = () => {
             </button>
           </NavLink>
         </div>
-        <div className="relative  group mx-9 md:mx-0 lg:w-[25rem] md:w-[250vw]">
+        <div className="relative  group mx-9 md:mx-0 2xl:w-[25rem] lg:w-[22rem] md:w-[250vw]">
           <img
             src={recreate}
             alt="recreatation image "
