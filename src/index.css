@@ -16,3 +16,7 @@ body {
 .no-scroll {
   overflow: hidden;
 }
+
+html {
+  overflow-x: hidden;
+}

@@ -46,12 +46,12 @@ const Instructors = () => {
   };
 
   return (
-    <div className=" md:py-16 text-center md:pb-32 py-20 relative">
-      <h1 className="md:text-6xl font-bold text-[2.2rem]">
+    <div className=" md:py-16 text-center lg:py-32 py-20 relative">
+      <h1 className="md:text-6xl font-bold text-[2.2rem] pb-8">
         Meet Our Talented <p className="md:mt-2 -mt-2">Instructors</p>
       </h1>
       <div
-        className="flex  lg:justify-between cursor-pointer md:overflow-x-hidden overflow-x-scroll custom-scrollbar h-full w-full lg:w-[1350px] md:gap-5 mx-auto py-10 px-5 lg:px-10 gap-10 "
+        className="flex  lg:justify-between cursor-pointer xl:overflow-x-hidden overflow-x-scroll custom-scrollbar h-full w-full xl:w-[1350px] md:gap-5 mx-auto py-10 px-5 lg:px-10 gap-10 "
         onClick={() => setSelectedCard(true)}
       >
         {tutors.map((item, index) => (
@@ -91,7 +91,7 @@ const Instructors = () => {
           className="w-full z-50 absolute top-0 left-0 flex justify-center h-full items-center"
           onClick={closeModal}
         >
-          <div className="lg:w-[45vw] w-10/12 mx-5 md:mx-auto shadow-lg rounded-[2.5rem]  md:pb-32 pb-8" >
+          <div className="2xl:w-[35vw] lg:w-[38vw] w-10/12 mx-5 md:mx-auto shadow-lg rounded-[2.5rem]  md:pb-32 pb-8 z-50">
             <div className=" bg-[#FFD53C] md:py-[4vh] p-3 rounded-tr-[2.5rem] rounded-tl-[2.5rem] flex items-center justify-center">
               <div className="border-8 border-[#FFE37F] rounded-full ">
                 <img

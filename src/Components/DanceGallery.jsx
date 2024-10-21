@@ -48,7 +48,7 @@ const DanceGallery = () => {
           <br className="md:block hidden" /> sneak peeks of upcoming
           performances.
         </p>
-        <div className="mx-auto  xl:w-[70vw]  md:mt-20 mt-10 cursor-pointer relative">
+        <div className="mx-auto  xl:w-[60vw]  md:mt-20 mt-10 cursor-pointer relative">
           <div className="grid lg:grid-cols-4 md:grid-cols-3 grid-cols-2 mx-4 gap-5">
             <div onClick={() => setSelectedImage(gall1)}>
               <img src={galleryImg1} alt="" />

@@ -7,7 +7,7 @@ const gridImage =
 const About = () => {
   return (
     <div
-      className="w-full bg-[#F3F1F1] text-center py-10 overflow-x-hidden"
+      className="w-full bg-[#F3F1F1] text-center py-10 overflow-x-hidden "
       id="studio"
     >
       <div>

@@ -10,7 +10,8 @@ const BookDanceClass = ({ onClose, img }) => {
   const [age, setAge] = useState("");
   const [program, setProgram] = useState("");
 
-  const isFormValid = parentsName && studentName && email && phone && age && program;
+  const isFormValid =
+    parentsName && studentName && email && phone && age && program;
 
   const handleOutsideClick = (e) => {
     if (popupRef.current && !popupRef.current.contains(e.target)) {
@@ -39,7 +40,11 @@ const BookDanceClass = ({ onClose, img }) => {
         ref={popupRef}
       >
         <div className="w-full md:h-[14.625rem] overflow-hidden">
-          <img className="w-full object-cover scale-105" src={img} alt="Dance Image" />
+          <img
+            className="w-full object-cover scale-105"
+            src={img}
+            alt="Dance Image"
+          />
         </div>
 
         <div className="pt-8 pb-3">
@@ -47,7 +52,8 @@ const BookDanceClass = ({ onClose, img }) => {
             Book Your Free Dance Experience
           </h2>
           <p className="text-center text-sm mb-6 text-[#707070] px-5">
-            Book a free dance class to see if we’re a good fit <br className="md:block hidden" />
+            Book a free dance class to see if we’re a good fit{" "}
+            <br className="md:block hidden" />
             before you commit.
           </p>
         </div>
@@ -56,7 +62,10 @@ const BookDanceClass = ({ onClose, img }) => {
           <form>
             <div className="grid md:grid-cols-2 grid-cols-1 md:mx-12 mx-3 gap-4">
               <div className="mb-4">
-                <label className="block text-gray-700 mb-2" htmlFor="parentsName">
+                <label
+                  className="block text-gray-700 mb-2"
+                  htmlFor="parentsName"
+                >
                   Parents Name
                 </label>
                 <input
@@ -69,7 +78,10 @@ const BookDanceClass = ({ onClose, img }) => {
                 />
               </div>
               <div className="mb-4">
-                <label className="block text-gray-700 mb-2" htmlFor="studentName">
+                <label
+                  className="block text-gray-700 mb-2"
+                  htmlFor="studentName"
+                >
                   Student Name
                 </label>
                 <input

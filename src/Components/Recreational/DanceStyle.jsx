@@ -21,7 +21,7 @@ const class8 =
 const DanceStyle = () => {
   return (
     <div className="w-full md:py-32 py-6">
-      <div className="2xl:w-[70%] lg:w-[90%] mx-auto ">
+      <div className="2xl:w-[80%] w-full mx-auto ">
         <h1 className="lg:text-6xl md:text-4xl text-[1.8rem] font-bold text-center">
           Dance Styles We Offer
         </h1>

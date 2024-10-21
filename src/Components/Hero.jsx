@@ -5,7 +5,7 @@ const heroVideo =
 const Hero = () => {
   return (
     <div
-      className="w-full text-white text-center overflow-hidden xl:h-[450px] lg:h-[750px] md:h-[550px] h-[310px]"
+      className="w-full text-white text-center overflow-hidden 2xl:h-[650px] xl:h-[550px] lg:h-[650px] md:h-[550px] h-[310px]"
       id="home"
       name="home"
     >
@@ -20,8 +20,8 @@ const Hero = () => {
           ></video>
         </div>
       </div>
-      <div className="w-full bg-custom-gradient px-18 py-20  z-40 text-center relative flex flex-col gap-2  lg:leading-10 xl:h-[670px] lg:h-[800px] lg:bottom-[860px] md:bottom-[860px] md:h-[550px] bottom-[880px] ">
-        <h1 className="font-extrabold md:mb-3 xl:pt-56 lg:text-7xl lg:pt-64 md:text-[3.5rem] md:pt-24 text-[1.8rem] mt-20">
+      <div className="w-full bg-custom-gradient px-18 py-20  z-40 text-center relative flex flex-col gap-2  lg:leading-10 xl:h-[870px] lg:h-[800px] lg:bottom-[860px] md:bottom-[860px] md:h-[550px] bottom-[880px] ">
+        <h1 className="font-extrabold md:mb-3 2xl:pt-96 xl:pt-[19rem] lg:text-7xl lg:pt-64 md:text-[3.5rem] md:pt-24 text-[1.8rem] mt-20">
           Dance Your Heart Out
         </h1>
         <i className="lg:text-2xl md:text-[1.4rem] text-[14px] px-20 lg:my-0 md:-my-3">
