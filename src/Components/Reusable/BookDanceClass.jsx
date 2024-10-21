@@ -47,11 +47,11 @@ const BookDanceClass = ({ onClose, img }) => {
           />
         </div>
 
-        <div className="pt-8 pb-3">
+        <div className="pt-4 pb-3">
           <h2 className="text-2xl font-bold mb-1 text-center">
             Book Your Free Dance Experience
           </h2>
-          <p className="text-center text-sm mb-6 text-[#707070] px-5">
+          <p className="text-center text-sm mb-4 text-[#707070] px-5">
             Book a free dance class to see if we’re a good fit{" "}
             <br className="md:block hidden" />
             before you commit.
@@ -60,10 +60,10 @@ const BookDanceClass = ({ onClose, img }) => {
 
         <div className="w-full">
           <form>
-            <div className="grid md:grid-cols-2 grid-cols-1 md:mx-12 mx-3 gap-4">
+            <div className="grid md:grid-cols-2 grid-cols-1 md:mx-12 mx-3 gap-3">
               <div className="mb-4">
                 <label
-                  className="block text-gray-700 mb-2"
+                  className="block text-gray-700 mb-2 text-[14px]"
                   htmlFor="parentsName"
                 >
                   Parents Name
@@ -71,7 +71,7 @@ const BookDanceClass = ({ onClose, img }) => {
                 <input
                   type="text"
                   id="parentsName"
-                  className="w-full border rounded-xl p-4 bg-[#FAFAFA] text-sm"
+                  className="w-full border rounded-xl p-3 bg-[#FAFAFA] text-sm"
                   placeholder="Jonathan"
                   value={parentsName}
                   onChange={(e) => setParentsName(e.target.value)}
@@ -79,7 +79,7 @@ const BookDanceClass = ({ onClose, img }) => {
               </div>
               <div className="mb-4">
                 <label
-                  className="block text-gray-700 mb-2"
+                  className="block text-gray-700 mb-2 text-[14px]"
                   htmlFor="studentName"
                 >
                   Student Name
@@ -87,45 +87,45 @@ const BookDanceClass = ({ onClose, img }) => {
                 <input
                   type="text"
                   id="studentName"
-                  className="w-full border rounded-xl p-4 bg-[#FAFAFA] text-sm"
+                  className="w-full border rounded-xl p-3 bg-[#FAFAFA] text-sm"
                   placeholder="Scofield"
                   value={studentName}
                   onChange={(e) => setStudentName(e.target.value)}
                 />
               </div>
               <div>
-                <label className="block text-gray-700 mb-2" htmlFor="email">
+                <label className="block text-gray-700 mb-2 text-[14px]" htmlFor="email">
                   Email
                 </label>
                 <input
                   type="email"
                   id="email"
-                  className="w-full border rounded-xl p-4 bg-[#FAFAFA] text-sm"
+                  className="w-full border rounded-xl p-3 bg-[#FAFAFA] text-sm"
                   placeholder="scofield76@gmail.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                 />
               </div>
               <div className="mb-4">
-                <label className="block text-gray-700 mb-2" htmlFor="phone">
+                <label className="block text-gray-700 mb-2 text-[14px]" htmlFor="phone">
                   Phone
                 </label>
                 <input
                   type="text"
                   id="phone"
-                  className="w-full border rounded-xl p-4 bg-[#FAFAFA]"
+                  className="w-full border rounded-xl p-3 bg-[#FAFAFA]"
                   placeholder="+1 5885 412 3645"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                 />
               </div>
               <div>
-                <label className="block text-gray-700 mb-2" htmlFor="age">
+                <label className="block text-gray-700 mb-2 text-[14px]" htmlFor="age">
                   Select Age
                 </label>
                 <select
                   id="age"
-                  className="w-full border rounded-xl p-4 bg-[#FAFAFA] text-sm"
+                  className="w-full border rounded-xl p-3 bg-[#FAFAFA] text-sm"
                   value={age}
                   onChange={(e) => setAge(e.target.value)}
                 >
@@ -135,12 +135,12 @@ const BookDanceClass = ({ onClose, img }) => {
                 </select>
               </div>
               <div>
-                <label className="block mb-2" htmlFor="program">
+                <label className="block mb-2 text-[14px]" htmlFor="program">
                   Select Dance Program
                 </label>
                 <select
                   id="program"
-                  className="w-full border rounded-xl p-4 bg-[#FAFAFA]"
+                  className="w-full border rounded-xl p-3 bg-[#FAFAFA]"
                   value={program}
                   onChange={(e) => setProgram(e.target.value)}
                 >
@@ -158,7 +158,7 @@ const BookDanceClass = ({ onClose, img }) => {
             <div className="grid grid-cols-1 mx-10 my-10">
               <button
                 type="submit"
-                className={`py-5 px-6 rounded-full ${
+                className={`py-3 px-6 rounded-full ${
                   isFormValid
                     ? "bg-[#FFC700] text-white cursor-pointer"
                     : "bg-gray-300 text-gray-500 cursor-not-allowed"

@@ -23,12 +23,12 @@ const pg6 =
 
 const DancePrograms = () => {
   return (
-    <div className=" py-10">
-      <div className="mx-auto flex flex-col items-center justify-center md:leading-10 mb-12">
+    <div className=" lg:py-6 py-12">
+      <div className="mx-auto flex flex-col items-center justify-center 2xl:leading-10 2xl:mb-12 lg:leading-8 lg:mb-10">
         <p className="rounded-full  bg-[#FFD233]   px-5 py-1  text-black ">
           Most Trending
         </p>
-        <h1 className="lg:text-6xl font-bold my-4 md:text-5xl text-3xl">
+        <h1 className="2xl:text-6xl lg:text-5xl font-bold 2xl:my-4 lg:my-3 md:text-5xl text-3xl my-2">
           Our Dance Programs
         </h1>
         <i className="md:text-xl text-sm">
@@ -36,7 +36,7 @@ const DancePrograms = () => {
         </i>
       </div>
 
-      <div className="2xl:w-full xl:w-[94%] mx-auto">
+      <div className=" xl:w-full mx-auto mt-8 lg:mt-0">
         <Swiper
           modules={[Autoplay, Pagination]} // Optional: Add modules for additional features
           spaceBetween={0} // Space between slides
@@ -56,9 +56,10 @@ const DancePrograms = () => {
             1024: {
               slidesPerView: 3, // Show 3 slides for desktops
             },
-            1880: {
+            1200: {
               slidesPerView: 4,
-            },
+            }
+            
           }}
           className="mx-3"
         >

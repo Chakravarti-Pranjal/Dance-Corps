@@ -12,7 +12,7 @@ const Iphone = ({ video, instaImg }) => {
       <img
         src={iphone}
         alt="iPhone"
-        className="relative z-30 w-[90vw] max-w-[18rem] h-auto pointer-events-none" // Disable pointer events on the iPhone image
+        className="relative z-30  2xl:w-[18rem] lg:w-[17rem] max-w-[15rem]  pointer-events-none" // Disable pointer events on the iPhone image
       />
 
       {/* Inner Content (Image/Video) */}
@@ -29,7 +29,7 @@ const Iphone = ({ video, instaImg }) => {
             loop
             muted
             preload="auto" // Preload video to avoid delay
-            className={`absolute inset-0 w-full h-full object-cover rounded-[2.8rem] z-30 pointer-events-auto transition-opacity transform ${
+            className={`absolute inset-0 w-full h-[90%]  object-cover rounded-[2.8rem] z-30 pointer-events-auto transition-opacity transform ${
               isHovered ? "opacity-100" : "opacity-0"
             }`} // Use object-cover to ensure the video fills the area while maintaining aspect ratio
             onCanPlay={() => setIsHovered(true)} // Only show when video is ready
@@ -38,7 +38,7 @@ const Iphone = ({ video, instaImg }) => {
           <img
             src={instaImg}
             alt="Instagram content"
-            className="absolute inset-0 w-full h-full object-cover rounded-[2.8rem]  z-30 pointer-events-auto transition-opacity opacity-100 transform"
+            className="absolute inset-0  w-full h-[90%]  object-cover rounded-[2.8rem]  z-30 pointer-events-auto transition-opacity opacity-100 transform"
           />
         )}
       </div>

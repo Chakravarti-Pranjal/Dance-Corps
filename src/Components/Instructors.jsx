@@ -51,13 +51,13 @@ const Instructors = () => {
         Meet Our Talented <p className="md:mt-2 -mt-2">Instructors</p>
       </h1>
       <div
-        className="flex  lg:justify-between cursor-pointer xl:overflow-x-hidden overflow-x-scroll custom-scrollbar h-full w-full xl:w-[1350px] md:gap-5 mx-auto py-10 px-5 lg:px-10 gap-10 "
+        className="flex  lg:justify-between cursor-pointer xl:overflow-x-hidden overflow-x-scroll custom-scrollbar h-full w-full xl:w-[1250px] md:gap-2 mx-auto py-10 px-5 lg:px-1 gap-10 "
         onClick={() => setSelectedCard(true)}
       >
         {tutors.map((item, index) => (
           <div
             key={index}
-            className="flex-shrink-0  w-[20rem] sm:w-[23.5rem] lg:w-[18rem] xl:w-[18.5rem] mx-auto relative group transform transition-all duration-700 ease-in-out hover:scale-105"
+            className="flex-shrink-0  w-[20rem]  sm:w-[21.5rem] lg:w-[18rem] xl:w-[18rem] mx-auto relative group transform transition-all duration-700 ease-in-out hover:scale-105"
           >
             {/* Image container */}
             <div className="w-full h-full" onClick={() => setImage(item.img)}>

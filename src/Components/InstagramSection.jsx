@@ -37,7 +37,7 @@ const InstagramSection = () => {
           performances.
         </p>
 
-        <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% py-10 px-12  2xl:w-[70.9%]  mt-10 rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain lg:overflow-x-hidden overflow-x-scroll ">
+        <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% py-10 px-12  2xl:w-[70.9%]  lg:w-[90%] mt-10  rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain lg:overflow-x-hidden overflow-x-scroll ">
           {/* first reel */}
           <Iphone video={video1} instaImg={insta1} />
 
@@ -47,27 +47,27 @@ const InstagramSection = () => {
           {/* third reel */}
           <Iphone video={video3} instaImg={insta3} />
           {/* fourth reel */}
-          <div className="relative z-40">
+          <div className="relative z-40 ">
             {/* First image (iPhone) */}
             <img
               src={iphone}
               alt=""
-              className="relative z-30 cursor-pointer w-[90vw] max-w-[18rem] h-auto"
+              className="relative z-30 cursor-pointer 2xl:w-[18rem] lg:w-[17rem] max-w-[15rem] h-auto"
             />
 
             {/* Second image (insta1) as the content inside the iPhone */}
-            <div className="absolute inset-0 z-20 flex justify-center items-center">
+            <div className="absolute inset-0 z-20 flex justify-center items-center ">
               <img
                 src={gradient}
                 alt=""
-                className="absolute top-0  rounded-tl-[3rem] rounded-tr-[2.2rem] h-[96%] w-[96%] z-10 pointer-events-none"
+                className="absolute top-0 object-cover saturate-105  rounded-tl-[3rem] rounded-tr-[2.2rem] h-[96%] w-[96%] z-10 pointer-events-none"
               />
               <video
                 src={video4}
                 autoPlay
                 loop
                 muted
-                className="absolute top-0 left-0 h-[32.9rem] rounded-tl-[2.8rem] rounded-tr-[2.8rem] z-0 pointer-events-none"
+                className="absolute top-0 left-0 h-[90%] rounded-[2.8rem] z-0 pointer-events-none"
               ></video>
 
               {/* Text and Button */}

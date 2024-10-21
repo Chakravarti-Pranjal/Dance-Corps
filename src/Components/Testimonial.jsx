@@ -14,12 +14,12 @@ import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 const Testimonial = () => {
   return (
     <div className="w-full bg-black text-white text-center">
-      <div className="py-12">
-        <h1 className="md:text-6xl font-bold text-3xl">
+      <div className="py-8">
+        <h1 className="md:text-5xl font-bold text-3xl">
           What Our Students &{" "}
           <span className="block md:mt-2 mt-1"> Family Say </span>
         </h1>
-        <p className="italic  md:text-xl text-sm px-10 my-8">
+        <p className="italic  md:text-lg text-sm px-10 my-8">
           Hear from Our Happy Students and Parents
         </p>
 

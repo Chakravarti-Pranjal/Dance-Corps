@@ -41,11 +41,11 @@ const DanceCard = ({ img, title, subtitle }) => {
         </div>
 
         {/* Description */}
-        <p className="text-sm text-gray-600 mb-4">{subtitle}</p>
+        <p className="text-[13px] text-gray-600 mb-4">{subtitle}</p>
 
         {/* Button */}
         <button
-          className="bg-[#FFC700] text-white py-2 px-6 rounded-full mt-5"
+          className="bg-[#FFC700] text-white py-2 px-6 rounded-full mt-3"
           onClick={handleBookClass}
         >
           Book Class
