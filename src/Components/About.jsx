@@ -7,7 +7,7 @@ const gridImage =
 const About = () => {
   return (
     <div
-      className="w-full bg-[#F3F1F1] text-center py-10 overflow-x-hidden "
+      className="w-full bg-[#F3F1F1] text-center py-14 overflow-x-hidden "
       id="studio"
     >
       <div>
@@ -46,7 +46,7 @@ const About = () => {
             </p>
             <hr className="lg:mt-20  md:hidden" />
 
-            <h2 className="2xl:text-4xl lg:text-3xl font-bold lg:my-5  md:mt-10 md:mb-5 md:text-3xl mt-10 text-xl mb-3">
+            <h2 className="2xl:text-4xl lg:text-3xl font-bold lg:mt-8  md:mt-10 md:mb-5 md:text-3xl mt-10 text-xl mb-3">
               Why Choose Us?
             </h2>
             <div className="2xl:leading-7 2xl:text-base lg:text-[15px]">
@@ -68,7 +68,7 @@ const About = () => {
               </p>
             </div>
           </div>
-          <div className="3xl:w-1/2 p-10 lg:w-[26rem]">
+          <div className="3xl:w-1/2 p-10 xl:w-[28rem] lg:w-[26rem]">
             <img src={gridImage} alt="gridImage" />
           </div>
         </div>

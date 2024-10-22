@@ -23,7 +23,7 @@ const pg6 =
 
 const DancePrograms = () => {
   return (
-    <div className=" lg:py-6 py-12">
+    <div className=" xl:py-12 lg:py-6 py-12">
       <div className="mx-auto flex flex-col items-center justify-center 2xl:leading-10 2xl:mb-12 lg:leading-8 lg:mb-10">
         <p className="rounded-full  bg-[#FFD233]   px-5 py-1  text-black ">
           Most Trending
@@ -58,8 +58,7 @@ const DancePrograms = () => {
             },
             1200: {
               slidesPerView: 4,
-            }
-            
+            },
           }}
           className="mx-3"
         >
