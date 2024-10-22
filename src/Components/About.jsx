@@ -68,7 +68,7 @@ const About = () => {
               </p>
             </div>
           </div>
-          <div className="2xl:w-1/2 p-10 lg:w-[26rem]">
+          <div className="3xl:w-1/2 p-10 lg:w-[26rem]">
             <img src={gridImage} alt="gridImage" />
           </div>
         </div>
