@@ -37,7 +37,7 @@ const InstagramSection = () => {
           performances.
         </p>
 
-        <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% py-10 px-12  2xl:w-[70.9%]  lg:w-[90%] mt-10  rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain lg:overflow-x-hidden overflow-x-scroll ">
+        <div className="mx-auto bg-gradient-to-b from-[#ffffff] from-5% to-[#F9F9F9] to-100% py-10 px-12  3xl:w-[60.5%]  lg:w-[71.9rem] mt-10  rounded-bl-3xl rounded-br-3xl flex text-center gap-8 object-contain lg:overflow-x-hidden overflow-x-scroll ">
           {/* first reel */}
           <Iphone video={video1} instaImg={insta1} />
 
